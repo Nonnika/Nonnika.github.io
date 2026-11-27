@@ -1,0 +1,357 @@
+@charset "utf-8";
+
+@layer components {
+  .post-md {
+    width: 100%;
+    max-width: 64ch;
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: 1.85;
+    color: var(--ink-body);
+    overflow-wrap: anywhere;
+  }
+
+  /* ── Headings (Strict 3-size discipline) ── */
+  .post-md h1,
+  .post-md h2,
+  .post-md h3,
+  .post-md h4,
+  .post-md h5,
+  .post-md h6 {
+    color: var(--ink);
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -0.015em;
+    margin-block: 2.2em 0.8em;
+    scroll-margin-top: 72px;
+  }
+
+  .post-md h1,
+  .post-md h2 {
+    font-size: var(--text-heading);
+    padding-block-end: 6px;
+    border-block-end: 1px solid var(--border);
+  }
+
+  .post-md h3 {
+    font-size: var(--text-body);
+    font-weight: 700;
+  }
+
+  .post-md h4,
+  .post-md h5,
+  .post-md h6 {
+    font-size: var(--text-sm);
+    font-weight: 700;
+  }
+
+  .post-md > :first-child {
+    margin-block-start: 0;
+  }
+
+  /* ── Paragraphs ── */
+  .post-md p {
+    margin-block: 1.3em;
+    font-size: var(--text-body);
+  }
+
+  /* ── Links ── */
+  .post-md a {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: #999999;
+    transition: text-decoration-color var(--duration-fast) var(--ease-out),
+      opacity var(--duration-fast) var(--ease-out);
+  }
+
+  .post-md a:hover {
+    text-decoration-color: var(--ink);
+    opacity: 0.7;
+  }
+
+  /* ── Lists (consistent body scale) ── */
+  .post-md ul,
+  .post-md ol {
+    margin-block: 1.25em;
+    padding-inline-start: 1.5em;
+    font-size: var(--text-body);
+  }
+
+  .post-md ul {
+    list-style: disc;
+  }
+
+  .post-md ol {
+    list-style: decimal;
+  }
+
+  .post-md li {
+    margin-block: 0.45em;
+    line-height: 1.8;
+  }
+
+  .post-md li::marker {
+    color: var(--ink-muted);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* ── Blockquote ── */
+  .post-md blockquote {
+    margin-block: 1.75em;
+    margin-inline: 0;
+    padding: 0.25em 0 0.25em 1.25em;
+    border-inline-start: 1.5px solid var(--ink);
+    color: var(--ink-muted);
+    font-size: var(--text-body);
+  }
+
+  .post-md blockquote > :first-child {
+    margin-block-start: 0;
+  }
+
+  .post-md blockquote > :last-child {
+    margin-block-end: 0;
+  }
+
+  /* ── Horizontal Rule ── */
+  .post-md hr {
+    border: 0;
+    border-block-start: 1px solid var(--border);
+    margin-block: 2.5em;
+  }
+
+  /* ── Tables (Booktabs Monochrome) ── */
+  .post-md > table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .post-md table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-block: 2em;
+    font-size: var(--text-sm);
+    font-variant-numeric: tabular-nums;
+    caption-side: bottom;
+  }
+
+  .post-md table caption {
+    margin-block-start: 0.6em;
+    font-size: var(--text-sm);
+    color: var(--ink-muted);
+    text-align: center;
+  }
+
+  .post-md thead tr {
+    border-block-start: 1.5px solid var(--ink);
+    border-block-end: 1px solid var(--ink);
+  }
+
+  .post-md thead th {
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  .post-md tbody tr {
+    border-block-end: 1px solid var(--border);
+  }
+
+  .post-md tbody tr:last-child {
+    border-block-end: 1.5px solid var(--ink);
+  }
+
+  .post-md th,
+  .post-md td {
+    padding: 0.65em 1em;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  /* ── Media & Figures ── */
+  .post-md img {
+    margin-block: 2em;
+    margin-inline: auto;
+    border: 1px solid var(--border);
+  }
+
+  .post-md figure {
+    margin-block: 2em;
+  }
+
+  .post-md figcaption {
+    margin-block-start: 0.6em;
+    font-size: var(--text-sm);
+    color: var(--ink-muted);
+    text-align: center;
+  }
+
+  /* ── Inline Code ── */
+  .post-md code {
+    font-family: var(--font-mono);
+    font-size: 0.875em;
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    padding: 0.1em 0.35em;
+    border-radius: 2px;
+  }
+
+  /* ── Code Blocks & Highlight.js ── */
+  .post-md pre {
+    position: relative;
+    margin-block: 1.8em;
+    padding: 1.15em 4.5em 1.15em 1.25em;
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    line-height: 1.65;
+    overflow-x: auto;
+  }
+
+  .post-md pre code {
+    background: none;
+    border: 0;
+    padding: 0;
+    font-size: inherit;
+    color: var(--ink);
+  }
+
+  .post-md figure.highlight {
+    position: relative;
+    margin-block: 1.8em;
+    background-color: var(--bg-subtle);
+    border: 1px solid var(--border);
+    border-radius: 2px;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    font-family: var(--font-mono);
+    font-size: var(--text-sm);
+    line-height: 1.65;
+  }
+
+  .post-md figure.highlight table {
+    width: max-content;
+    min-width: 100%;
+    margin: 0;
+    border: 0;
+  }
+
+  .post-md figure.highlight thead tr,
+  .post-md figure.highlight tbody tr {
+    border: 0;
+  }
+
+  .post-md figure.highlight td {
+    border: 0;
+    padding: 0;
+  }
+
+  .post-md figure.highlight .gutter {
+    background-color: #efefef;
+    border-inline-end: 1px solid var(--border);
+    padding: 12px;
+    text-align: right;
+    color: var(--ink-muted);
+    user-select: none;
+  }
+
+  .post-md figure.highlight .code {
+    padding: 12px 68px 12px 16px;
+    background-color: var(--bg-subtle);
+  }
+
+  .post-md figure.highlight .code pre,
+  .post-md figure.highlight .gutter pre {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    font-size: inherit;
+    line-height: inherit;
+  }
+
+  .post-md table.hljs-ln {
+    width: 100%;
+    border: 0;
+    margin: 0;
+  }
+
+  .post-md table.hljs-ln tr {
+    border: 0;
+  }
+
+  .post-md table.hljs-ln td {
+    border: 0;
+    padding: 0;
+  }
+
+  .post-md .hljs-ln-numbers {
+    background-color: #efefef;
+    border-inline-end: 1px solid var(--border);
+    color: var(--ink-muted);
+    padding: 2px 12px 2px 10px;
+    text-align: right;
+    user-select: none;
+    vertical-align: top;
+  }
+
+  .post-md .hljs-ln-code {
+    padding-inline-start: 14px;
+  }
+
+  .code-copy-btn {
+    position: absolute;
+    inset-block-start: 8px;
+    inset-inline-end: 8px;
+    z-index: 2;
+    min-block-size: 32px;
+    padding: 4px 10px;
+    background-color: var(--bg);
+    color: var(--ink);
+    border: 1px solid var(--border);
+    font-family: var(--font-sans);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: border-color var(--duration-fast) var(--ease-out),
+      background-color var(--duration-fast) var(--ease-out),
+      color var(--duration-fast) var(--ease-out);
+  }
+
+  .code-copy-btn:hover {
+    border-color: var(--ink);
+    background-color: var(--ink);
+    color: var(--bg);
+  }
+
+  /* ── KaTeX Display Overflow Guard & MathML Fallback ── */
+  .post-md .katex-mathml {
+    position: absolute;
+    clip: rect(1px, 1px, 1px, 1px);
+    padding: 0;
+    border: 0;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+  }
+
+  .post-md .katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-block: 0.4em;
+  }
+
+  @media (max-width: 600px) {
+    .post-md th,
+    .post-md td {
+      padding: 0.5em 0.75em;
+    }
+  }
+}

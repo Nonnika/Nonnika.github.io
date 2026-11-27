@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light">
+
+  <!-- SEO: 搜索引擎验证 -->
+  <meta name="google-site-verification" content="m6tVLxlBhNiPB73JBlVS_E1wwVF81EA9Ts6_8jX_DBA">
+
+  <!-- Title -->
+  
+  <title>依赖注入 - Nonnika&#39;s Blog</title>
+
+  <!-- SEO: meta description -->
+  
+    
+    <meta name="description" content="依赖项 很多时候，类都需要其他类的对象才能正常运行。如果某个类需要另一个类，则所需的类称为依赖项。 依赖注入（ DI ） 依赖项注入是指在运行时提供依赖项，而不是将其硬编码到调用类中。 实现依赖项注入：  有助于提高代码的可重用性。代码不依赖于特定对象，从而提高灵活性。 使重构更轻松。代码是松散耦合的，因此重构一段代码">
+  
+
+  <!-- SEO: meta keywords -->
+  
+    
+    
+    
+    
+      <meta name="keywords" content="Android,设计模式,技术开发">
+    
+  
+
+  <!-- Open Graph -->
+  <meta name="description" content="依赖项 很多时候，类都需要其他类的对象才能正常运行。如果某个类需要另一个类，则所需的类称为依赖项。 依赖注入（ DI ） 依赖项注入是指在运行时提供依赖项，而不是将其硬编码到调用类中。 实现依赖项注入：  有助于提高代码的可重用性。代码不依赖于特定对象，从而提高灵活性。 使重构更轻松。代码是松散耦合的，因此重构一段代码不会影响另一段代码。 有助于进行测试。可以在测试期间传入测试对象。  if (t">
+<meta property="og:type" content="article">
+<meta property="og:title" content="依赖注入">
+<meta property="og:url" content="https://blog.liewyoung.top/2025/10/23/%E4%BE%9D%E8%B5%96%E6%B3%A8%E5%85%A5/index.html">
+<meta property="og:site_name" content="Nonnika&#39;s Blog">
+<meta property="og:description" content="依赖项 很多时候，类都需要其他类的对象才能正常运行。如果某个类需要另一个类，则所需的类称为依赖项。 依赖注入（ DI ） 依赖项注入是指在运行时提供依赖项，而不是将其硬编码到调用类中。 实现依赖项注入：  有助于提高代码的可重用性。代码不依赖于特定对象，从而提高灵活性。 使重构更轻松。代码是松散耦合的，因此重构一段代码不会影响另一段代码。 有助于进行测试。可以在测试期间传入测试对象。  if (t">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2025-10-23T12:04:17.000Z">
+<meta property="article:modified_time" content="2026-11-27T10:23:57.961Z">
+<meta property="article:author" content="Nonnika">
+<meta property="article:tag" content="Android">
+<meta property="article:tag" content="设计模式">
+<meta name="twitter:card" content="summary">
+
+  <!-- Canonical -->
+  
+    <link rel="canonical" href="https://blog.liewyoung.top/2025/10/23/依赖注入/">
+  
+
+  <!-- RSS autodiscovery -->
+  <link rel="alternate" type="application/atom+xml" title="Nonnika&#39;s Blog" href="/atom.xml">
+
+  <!-- SEO: JSON-LD -->
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "依赖注入",
+    "datePublished": "2025-10-23T20:04:17+08:00",
+    "dateModified": "2026-11-27T18:23:57+08:00",
+    "author": {
+      "@type": "Person",
+      "name": "Nonnika"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Nonnika&#39;s Blog"
+    },
+    "description": "依赖项 很多时候，类都需要其他类的对象才能正常运行。如果某个类需要另一个类，则所需的类称为依赖项。 依赖注入（ DI ） 依赖项注入是指在运行时提供依赖项，而不是将其硬编码到调用类中。 实现依赖项注入：  有助于提高代码的可重用性。代码不依赖于特定对象，从而提高灵活性。 使重构更轻松。代码是松散耦合的，因此重构一段代码",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://blog.liewyoung.top/2025/10/23/依赖注入/"
+    }
+  }
+  </script>
+  
+
+  <!-- Favicon -->
+  <link rel="icon" href="/img/favicon.ico">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+
+  <!-- Typography: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+
+  <!-- Stylesheets -->
+  
+<link rel="stylesheet" href="/css/reset.css">
+
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  
+<link rel="stylesheet" href="/css/markdown.css">
+
+  
+<link rel="stylesheet" href="/css/github.css">
+
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">跳至正文</a>
+  
+    <div class="reading-progress" aria-hidden="true"></div>
+  
+  <div class="site-shell">
+    <header class="site-rail" id="siteRail">
+  <div class="rail-identity">
+    <a class="rail-brand" href="/">Nonnika&#39;s Blog</a>
+    
+      <p class="rail-motto">The unexamined life is not worth living.</p>
+    
+  </div>
+
+  <nav class="rail-nav" aria-label="主导航">
+    <button
+      class="menu-button"
+      type="button"
+      popovertarget="site-menu"
+      popovertargetaction="toggle"
+      aria-controls="site-menu"
+      aria-expanded="false"
+    >菜单</button>
+
+    <ul id="site-menu" class="site-menu" popover="auto">
+      
+        <li>
+          <a href="/">文章</a>
+        </li>
+      
+        <li>
+          <a href="/archives">归档</a>
+        </li>
+      
+        <li>
+          <a href="/about">关于</a>
+        </li>
+      
+    </ul>
+  </nav>
+
+  <button type="button" class="rail-search" id="searchTrigger" aria-label="搜索文章">
+    <svg class="search-icon-btn" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+      <circle cx="11" cy="11" r="7"></circle>
+      <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+    </svg>
+    <span class="search-label">搜索</span>
+    <kbd class="search-shortcut" aria-hidden="true">⌘K</kbd>
+  </button>
+
+  
+    <nav class="rail-toc" aria-label="文章目录">
+      <p class="rail-toc-title">目录</p>
+      <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BE%9D%E8%B5%96%E9%A1%B9"><span class="toc-text">依赖项</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BE%9D%E8%B5%96%E6%B3%A8%E5%85%A5%EF%BC%88-DI-%EF%BC%89"><span class="toc-text">依赖注入（ DI ）</span></a></li></ol>
+    </nav>
+  
+</header>
+
+    <main id="main-content" class="site-canvas" tabindex="-1">
+      
+<article class="post-article">
+  <header class="post-head">
+    <h1 class="post-title">依赖注入</h1>
+    <div class="post-meta">
+      <time datetime="2025-10-23">2025.10.23</time>
+      
+      <span aria-hidden="true">&middot;</span>
+      <span><a href="/categories/%E6%8A%80%E6%9C%AF%E5%BC%80%E5%8F%91/">技术开发</a></span>
+      
+      <span aria-hidden="true">&middot;</span>
+      <span class="tabular-num">约 1 分钟</span>
+    </div>
+  </header>
+
+  <div class="post-md"><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><h2 id="依赖项">依赖项</h2>
+<p>很多时候，类都需要其他类的对象才能正常运行。如果某个类需要另一个类，则所需的类称为<strong>依赖项</strong>。</p>
+<h2 id="依赖注入（-DI-）">依赖注入（ DI ）</h2>
+<p>依赖项注入是指在运行时提供依赖项，而不是将其硬编码到调用类中。</p>
+<p>实现依赖项注入：</p>
+<ul>
+<li><strong>有助于提高代码的可重用性</strong>。代码不依赖于特定对象，从而提高灵活性。</li>
+<li><strong>使重构更轻松</strong>。代码是松散耦合的，因此重构一段代码不会影响另一段代码。</li>
+<li><strong>有助于进行测试</strong>。可以在测试期间传入测试对象。</li>
+</ul>
+</div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {
+        var options = {
+            selector: '.gallery-item'
+        };
+        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);
+        }</script></div>
+
+  
+  <div class="post-foot">
+    
+    <div class="post-tags">
+      
+        <a href="/tags/Android/">#Android</a>
+      
+        <a href="/tags/%E8%AE%BE%E8%AE%A1%E6%A8%A1%E5%BC%8F/">#设计模式</a>
+      
+    </div>
+    
+
+    
+    <nav class="post-nav" aria-label="相邻文章">
+      <div class="post-nav-item">
+        
+        <span class="post-nav-dir">&larr; 上一篇</span>
+        <a class="post-nav-link" href="/2025/10/23/AI%E8%AE%A9%E6%88%91%E4%BB%AC%E5%8F%98%E5%BC%B1%E4%BA%86%E5%90%97/">AI让我们变弱了吗</a>
+        
+      </div>
+      <div class="post-nav-item post-nav-next">
+        
+        <span class="post-nav-dir">下一篇 &rarr;</span>
+        <a class="post-nav-link" href="/2025/10/14/%E5%A4%B4%E8%84%91%E9%A3%8E%E6%9A%B4%E5%A4%A7%E5%B8%88Prompt/">头脑风暴大师Prompt</a>
+        
+      </div>
+    </nav>
+    
+  </div>
+  
+</article>
+
+
+    </main>
+    <footer class="site-colophon">
+  <div class="colophon-links">
+    <a href="https://github.com/Nonnika" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <span aria-hidden="true">/</span>
+    <a href="/atom.xml" target="_blank" rel="noopener noreferrer">RSS</a>
+    <span aria-hidden="true">/</span>
+    <a href="mailto:SunCanHelpU@outlook.com">Email</a>
+  </div>
+  <p class="colophon-copy">
+    &copy; 2026 Nonnika
+    <span aria-hidden="true">&middot;</span>
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+  </p>
+</footer>
+
+  
+<script src="/js/highlight.min.js"></script>
+
+  
+<script src="/js/highlightjs-line-numbers.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (typeof hljs === 'undefined') return;
+      document.querySelectorAll('.post-md pre > code:not(.hljs)').forEach(function (block) {
+        hljs.highlightElement(block);
+        if (typeof hljs.lineNumbersBlock === 'function') {
+          hljs.lineNumbersBlock(block);
+        }
+      });
+    });
+  </script>
+
+
+  </div>
+  <dialog id="searchDialog" class="search-dialog" closedby="any" aria-labelledby="searchDialogTitle" data-search-url="/search.json">
+  <div class="search-dialog-inner">
+    <div class="search-dialog-head">
+      <h1 id="searchDialogTitle" class="search-dialog-title">搜索文章</h1>
+      <button type="button" class="search-close" id="searchClose" aria-label="关闭搜索">关闭</button>
+    </div>
+
+    <search>
+      <label for="searchInput" class="visually-hidden">搜索文章标题或内容</label>
+      <div class="search-input-wrap">
+        <svg class="search-icon-input" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="输入关键词搜索标题或正文"
+          autocomplete="off"
+          autofocus
+        >
+      </div>
+    </search>
+
+    <div id="searchStatus" class="search-status" aria-live="polite">输入关键词开始搜索</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</dialog>
+
+  <script src="/js/search.js" defer></script>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

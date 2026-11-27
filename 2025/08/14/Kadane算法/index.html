@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light">
+
+  <!-- SEO: 搜索引擎验证 -->
+  <meta name="google-site-verification" content="m6tVLxlBhNiPB73JBlVS_E1wwVF81EA9Ts6_8jX_DBA">
+
+  <!-- Title -->
+  
+  <title>Kadane算法 - Nonnika&#39;s Blog</title>
+
+  <!-- SEO: meta description -->
+  
+    
+    <meta name="description" content="Kadane算法——最大子数组和问题 问题定义 给定一个整数数组，找出其中和最大的连续子数组，并返回这个最大和。 子数组：数组中连续的元素序列。例如数组 [1,2,3,4] 的子数组有 [1]、[1,2]、[2,3]、[1,2,3] 等。 Kadane算法的核心思想 Kadane算法基于动态规划的思想，通过一次遍历就能">
+  
+
+  <!-- SEO: meta keywords -->
+  
+    
+    
+    
+    
+      <meta name="keywords" content="算法,动态规划,算法与基础">
+    
+  
+
+  <!-- Open Graph -->
+  <meta name="description" content="Kadane算法——最大子数组和问题 问题定义 给定一个整数数组，找出其中和最大的连续子数组，并返回这个最大和。 子数组：数组中连续的元素序列。例如数组 [1,2,3,4] 的子数组有 [1]、[1,2]、[2,3]、[1,2,3] 等。 Kadane算法的核心思想 Kadane算法基于动态规划的思想，通过一次遍历就能找到最大子数组和。 核心状态转移方程： dp[i] &#x3D; max(nums[i],">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kadane算法">
+<meta property="og:url" content="https://blog.liewyoung.top/2025/08/14/Kadane%E7%AE%97%E6%B3%95/index.html">
+<meta property="og:site_name" content="Nonnika&#39;s Blog">
+<meta property="og:description" content="Kadane算法——最大子数组和问题 问题定义 给定一个整数数组，找出其中和最大的连续子数组，并返回这个最大和。 子数组：数组中连续的元素序列。例如数组 [1,2,3,4] 的子数组有 [1]、[1,2]、[2,3]、[1,2,3] 等。 Kadane算法的核心思想 Kadane算法基于动态规划的思想，通过一次遍历就能找到最大子数组和。 核心状态转移方程： dp[i] &#x3D; max(nums[i],">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2025-08-14T10:37:00.000Z">
+<meta property="article:modified_time" content="2026-11-27T10:24:40.571Z">
+<meta property="article:author" content="Nonnika">
+<meta property="article:tag" content="算法">
+<meta property="article:tag" content="动态规划">
+<meta name="twitter:card" content="summary">
+
+  <!-- Canonical -->
+  
+    <link rel="canonical" href="https://blog.liewyoung.top/2025/08/14/Kadane算法/">
+  
+
+  <!-- RSS autodiscovery -->
+  <link rel="alternate" type="application/atom+xml" title="Nonnika&#39;s Blog" href="/atom.xml">
+
+  <!-- SEO: JSON-LD -->
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Kadane算法",
+    "datePublished": "2025-08-14T18:37:00+08:00",
+    "dateModified": "2026-11-27T18:24:40+08:00",
+    "author": {
+      "@type": "Person",
+      "name": "Nonnika"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Nonnika&#39;s Blog"
+    },
+    "description": "Kadane算法——最大子数组和问题 问题定义 给定一个整数数组，找出其中和最大的连续子数组，并返回这个最大和。 子数组：数组中连续的元素序列。例如数组 [1,2,3,4] 的子数组有 [1]、[1,2]、[2,3]、[1,2,3] 等。 Kadane算法的核心思想 Kadane算法基于动态规划的思想，通过一次遍历就能",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://blog.liewyoung.top/2025/08/14/Kadane算法/"
+    }
+  }
+  </script>
+  
+
+  <!-- Favicon -->
+  <link rel="icon" href="/img/favicon.ico">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+
+  <!-- Typography: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+
+  <!-- Stylesheets -->
+  
+<link rel="stylesheet" href="/css/reset.css">
+
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  
+<link rel="stylesheet" href="/css/markdown.css">
+
+  
+<link rel="stylesheet" href="/css/github.css">
+
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">跳至正文</a>
+  
+    <div class="reading-progress" aria-hidden="true"></div>
+  
+  <div class="site-shell">
+    <header class="site-rail" id="siteRail">
+  <div class="rail-identity">
+    <a class="rail-brand" href="/">Nonnika&#39;s Blog</a>
+    
+      <p class="rail-motto">The unexamined life is not worth living.</p>
+    
+  </div>
+
+  <nav class="rail-nav" aria-label="主导航">
+    <button
+      class="menu-button"
+      type="button"
+      popovertarget="site-menu"
+      popovertargetaction="toggle"
+      aria-controls="site-menu"
+      aria-expanded="false"
+    >菜单</button>
+
+    <ul id="site-menu" class="site-menu" popover="auto">
+      
+        <li>
+          <a href="/">文章</a>
+        </li>
+      
+        <li>
+          <a href="/archives">归档</a>
+        </li>
+      
+        <li>
+          <a href="/about">关于</a>
+        </li>
+      
+    </ul>
+  </nav>
+
+  <button type="button" class="rail-search" id="searchTrigger" aria-label="搜索文章">
+    <svg class="search-icon-btn" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+      <circle cx="11" cy="11" r="7"></circle>
+      <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+    </svg>
+    <span class="search-label">搜索</span>
+    <kbd class="search-shortcut" aria-hidden="true">⌘K</kbd>
+  </button>
+
+  
+    <nav class="rail-toc" aria-label="文章目录">
+      <p class="rail-toc-title">目录</p>
+      <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#Kadane%E7%AE%97%E6%B3%95%E2%80%94%E2%80%94%E6%9C%80%E5%A4%A7%E5%AD%90%E6%95%B0%E7%BB%84%E5%92%8C%E9%97%AE%E9%A2%98"><span class="toc-text">Kadane算法——最大子数组和问题</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%97%AE%E9%A2%98%E5%AE%9A%E4%B9%89"><span class="toc-text">问题定义</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#Kadane%E7%AE%97%E6%B3%95%E7%9A%84%E6%A0%B8%E5%BF%83%E6%80%9D%E6%83%B3"><span class="toc-text">Kadane算法的核心思想</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AE%97%E6%B3%95%E6%AD%A5%E9%AA%A4%EF%BC%9A"><span class="toc-text">算法步骤：</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%AE%97%E6%B3%95%E7%A4%BA%E4%BE%8B"><span class="toc-text">算法示例</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88%E8%BF%99%E6%A0%B7%E5%81%9A%E6%98%AF%E5%AF%B9%E7%9A%84%EF%BC%9F"><span class="toc-text">为什么这样做是对的？</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%AE%8C%E6%95%B4%E4%BB%A3%E7%A0%81%E5%AE%9E%E7%8E%B0"><span class="toc-text">完整代码实现</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%A4%8D%E6%9D%82%E5%BA%A6%E5%88%86%E6%9E%90"><span class="toc-text">复杂度分析</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%89%B9%E6%AE%8A%E6%83%85%E5%86%B5%E5%A4%84%E7%90%86"><span class="toc-text">特殊情况处理</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E6%8E%A8%E8%8D%90%E7%BB%83%E4%B9%A0%E9%A2%98"><span class="toc-text">推荐练习题</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E7%AE%97%E6%B3%95%E6%89%A9%E5%B1%95"><span class="toc-text">算法扩展</span></a></li></ol>
+    </nav>
+  
+</header>
+
+    <main id="main-content" class="site-canvas" tabindex="-1">
+      
+<article class="post-article">
+  <header class="post-head">
+    <h1 class="post-title">Kadane算法</h1>
+    <div class="post-meta">
+      <time datetime="2025-08-14">2025.08.14</time>
+      
+      <span aria-hidden="true">&middot;</span>
+      <span><a href="/categories/%E7%AE%97%E6%B3%95%E4%B8%8E%E5%9F%BA%E7%A1%80/">算法与基础</a></span>
+      
+      <span aria-hidden="true">&middot;</span>
+      <span class="tabular-num">约 6 分钟</span>
+    </div>
+  </header>
+
+  <div class="post-md"><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><h2 id="Kadane算法——最大子数组和问题">Kadane算法——最大子数组和问题</h2>
+<h3 id="问题定义">问题定义</h3>
+<p>给定一个整数数组，找出其中和最大的连续子数组，并返回这个最大和。<br>
+子数组：数组中连续的元素序列。例如数组 [1,2,3,4] 的子数组有 [1]、[1,2]、[2,3]、[1,2,3] 等。</p>
+<h3 id="Kadane算法的核心思想">Kadane算法的核心思想</h3>
+<p>Kadane算法基于动态规划的思想，通过一次遍历就能找到最大子数组和。<br>
+核心状态转移方程：<br>
+dp[i] = max(nums[i], dp[i-1] + nums[i])</p>
+<p>其中 dp[i] 表示以第i个元素结尾的最大子数组和。</p>
+<h3 id="算法步骤：">算法步骤：</h3>
+<ol>
+<li>维护两个变量：current_max（当前最大值）和 global_max（全局最大值）</li>
+<li>从第二个元素开始遍历数组</li>
+<li>对于每个元素，选择较大值：要么单独成为新的子数组开始，要么加入前面的子数组</li>
+<li>更新全局最大值</li>
+</ol>
+<h3 id="算法示例">算法示例</h3>
+<p>以数组 [5, -3, 2, -1, 4] 为例：<br>
+初始：current_max = 5, global_max = 5</p>
+<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><code class="hljs cpp">i=<span class="hljs-number">1</span>, nums[<span class="hljs-number">1</span>]=<span class="hljs-number">-3</span>:<br>  current_max = <span class="hljs-built_in">max</span>(<span class="hljs-number">-3</span>, <span class="hljs-number">5</span>+(<span class="hljs-number">-3</span>)) = <span class="hljs-built_in">max</span>(<span class="hljs-number">-3</span>, <span class="hljs-number">2</span>) = <span class="hljs-number">2</span><br>  global_max = <span class="hljs-built_in">max</span>(<span class="hljs-number">5</span>, <span class="hljs-number">2</span>) = <span class="hljs-number">5</span><br><br>i=<span class="hljs-number">2</span>, nums[<span class="hljs-number">2</span>]=<span class="hljs-number">2</span>:<br>  current_max = <span class="hljs-built_in">max</span>(<span class="hljs-number">2</span>, <span class="hljs-number">2</span><span class="hljs-number">+2</span>) = <span class="hljs-number">4</span><br>  global_max = <span class="hljs-built_in">max</span>(<span class="hljs-number">5</span>, <span class="hljs-number">4</span>) = <span class="hljs-number">5</span><br><br>i=<span class="hljs-number">3</span>, nums[<span class="hljs-number">3</span>]=<span class="hljs-number">-1</span>:<br>  current_max = <span class="hljs-built_in">max</span>(<span class="hljs-number">-1</span>, <span class="hljs-number">4</span>+(<span class="hljs-number">-1</span>)) = <span class="hljs-number">3</span><br>  global_max = <span class="hljs-built_in">max</span>(<span class="hljs-number">5</span>, <span class="hljs-number">3</span>) = <span class="hljs-number">5</span><br><br>i=<span class="hljs-number">4</span>, nums[<span class="hljs-number">4</span>]=<span class="hljs-number">4</span>:<br>  current_max = <span class="hljs-built_in">max</span>(<span class="hljs-number">4</span>, <span class="hljs-number">3</span><span class="hljs-number">+4</span>) = <span class="hljs-number">7</span><br>  global_max = <span class="hljs-built_in">max</span>(<span class="hljs-number">5</span>, <span class="hljs-number">7</span>) = <span class="hljs-number">7</span><br></code></pre></td></tr></table></figure>
+<p>最终答案：7，对应子数组 [2, -1, 4]</p>
+<h3 id="为什么这样做是对的？">为什么这样做是对的？</h3>
+<p>当 current_max + nums[i] &lt; nums[i] 时，说明前面的子数组对当前元素产生了&quot;负贡献&quot;，此时应该抛弃前面的结果，从当前元素重新开始。这样保证了每一步都选择局部最优解，最终得到全局最优解。</p>
+<h3 id="完整代码实现">完整代码实现</h3>
+<figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br><span class="line">25</span><br><span class="line">26</span><br><span class="line">27</span><br><span class="line">28</span><br><span class="line">29</span><br><span class="line">30</span><br><span class="line">31</span><br><span class="line">32</span><br><span class="line">33</span><br><span class="line">34</span><br><span class="line">35</span><br><span class="line">36</span><br><span class="line">37</span><br><span class="line">38</span><br><span class="line">39</span><br><span class="line">40</span><br><span class="line">41</span><br><span class="line">42</span><br><span class="line">43</span><br><span class="line">44</span><br><span class="line">45</span><br><span class="line">46</span><br><span class="line">47</span><br><span class="line">48</span><br><span class="line">49</span><br><span class="line">50</span><br><span class="line">51</span><br><span class="line">52</span><br></pre></td><td class="code"><pre><code class="hljs cpp"><span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">&lt;iostream&gt;</span></span><br><span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">&lt;vector&gt;</span></span><br><span class="hljs-meta">#<span class="hljs-keyword">include</span> <span class="hljs-string">&lt;algorithm&gt;</span></span><br><span class="hljs-keyword">using</span> <span class="hljs-keyword">namespace</span> std;<br><br><span class="hljs-keyword">struct</span> <span class="hljs-title class_">Result</span> &#123;<br>    <span class="hljs-type">long</span> <span class="hljs-type">long</span> max_sum;<br>    <span class="hljs-type">int</span> start;<br>    <span class="hljs-type">int</span> end;<br>&#125;;<br><br><span class="hljs-function">Result <span class="hljs-title">kadane</span><span class="hljs-params">(<span class="hljs-type">const</span> vector&lt;<span class="hljs-type">int</span>&gt;&amp; nums)</span> </span>&#123;<br>    <span class="hljs-type">int</span> n = nums.<span class="hljs-built_in">size</span>();<br>    <span class="hljs-keyword">if</span> (n == <span class="hljs-number">0</span>) <span class="hljs-keyword">return</span> &#123;<span class="hljs-number">0</span>, <span class="hljs-number">-1</span>, <span class="hljs-number">-1</span>&#125;;<br>    <br>    <span class="hljs-type">long</span> <span class="hljs-type">long</span> current_max = nums[<span class="hljs-number">0</span>];<br>    <span class="hljs-type">long</span> <span class="hljs-type">long</span> global_max = nums[<span class="hljs-number">0</span>];<br>    <span class="hljs-type">int</span> start = <span class="hljs-number">0</span>, end = <span class="hljs-number">0</span>, temp_start = <span class="hljs-number">0</span>;<br>    <br>    <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> i = <span class="hljs-number">1</span>; i &lt; n; i++) &#123;<br>        <span class="hljs-keyword">if</span> (nums[i] &gt; current_max + nums[i]) &#123;<br>            current_max = nums[i];<br>            temp_start = i;  <span class="hljs-comment">// 新的候选起点</span><br>        &#125; <span class="hljs-keyword">else</span> &#123;<br>            current_max += nums[i];<br>        &#125;<br>        <br>        <span class="hljs-keyword">if</span> (current_max &gt; global_max) &#123;<br>            global_max = current_max;<br>            start = temp_start;<br>            end = i;<br>        &#125;<br>    &#125;<br>    <br>    <span class="hljs-keyword">return</span> &#123;global_max, start, end&#125;;<br>&#125;<br><br><span class="hljs-function"><span class="hljs-type">int</span> <span class="hljs-title">main</span><span class="hljs-params">()</span> </span>&#123;<br>    <span class="hljs-type">int</span> n;<br>    cin &gt;&gt; n;<br>    <br>    <span class="hljs-function">vector&lt;<span class="hljs-type">int</span>&gt; <span class="hljs-title">nums</span><span class="hljs-params">(n)</span></span>;<br>    <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> i = <span class="hljs-number">0</span>; i &lt; n; i++) &#123;<br>        cin &gt;&gt; nums[i];<br>    &#125;<br>    <br>    Result result = <span class="hljs-built_in">kadane</span>(nums);<br>    cout &lt;&lt; <span class="hljs-string">&quot;最大子数组和: &quot;</span> &lt;&lt; result.max_sum &lt;&lt; endl;<br>    cout &lt;&lt; <span class="hljs-string">&quot;子数组范围: [&quot;</span> &lt;&lt; result.start &lt;&lt; <span class="hljs-string">&quot;, &quot;</span> &lt;&lt; result.end &lt;&lt; <span class="hljs-string">&quot;]&quot;</span> &lt;&lt; endl;<br>    <br>    <span class="hljs-keyword">return</span> <span class="hljs-number">0</span>;<br>&#125;<br></code></pre></td></tr></table></figure>
+<h3 id="复杂度分析">复杂度分析</h3>
+<ul>
+<li>时间复杂度：O(n)，只需要一次遍历</li>
+<li>空间复杂度：O(1)，只使用了常数个额外变量</li>
+</ul>
+<h3 id="特殊情况处理">特殊情况处理</h3>
+<ol>
+<li>全为负数：返回最大的那个负数</li>
+<li>空数组：根据题目要求返回0或报错</li>
+<li>数据范围大：使用 long long 防止溢出</li>
+</ol>
+<h2 id="推荐练习题">推荐练习题</h2>
+<ul>
+<li>LeetCode 53: Maximum Subarray</li>
+<li>LeetCode 918: Maximum Sum Circular Subarray</li>
+<li>杭电OJ 1003: Max Sum</li>
+</ul>
+<h2 id="算法扩展">算法扩展</h2>
+<ul>
+<li>二维数组的最大子矩阵和</li>
+<li>环形数组的最大子数组和</li>
+<li>找出所有最大和的子数组</li>
+</ul>
+<p>Kadane算法是动态规划在数组问题中的经典应用，掌握其思想对解决类似问题很有帮助。</p>
+</div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {
+        var options = {
+            selector: '.gallery-item'
+        };
+        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);
+        }</script></div>
+
+  
+  <div class="post-foot">
+    
+    <div class="post-tags">
+      
+        <a href="/tags/%E7%AE%97%E6%B3%95/">#算法</a>
+      
+        <a href="/tags/%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92/">#动态规划</a>
+      
+    </div>
+    
+
+    
+    <nav class="post-nav" aria-label="相邻文章">
+      <div class="post-nav-item">
+        
+        <span class="post-nav-dir">&larr; 上一篇</span>
+        <a class="post-nav-link" href="/2025/08/14/%E8%AF%BB%E3%80%8A%E9%9A%90%E8%97%8F%E7%9A%84%E6%BD%9C%E8%83%BD%E3%80%8B%E6%88%91%E5%BE%97%E5%88%B0%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%9F/">读《隐藏的潜能》我得到了什么？</a>
+        
+      </div>
+      <div class="post-nav-item post-nav-next">
+        
+        <span class="post-nav-dir">下一篇 &rarr;</span>
+        <a class="post-nav-link" href="/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86-2/">资源整理_2</a>
+        
+      </div>
+    </nav>
+    
+  </div>
+  
+</article>
+
+
+    </main>
+    <footer class="site-colophon">
+  <div class="colophon-links">
+    <a href="https://github.com/Nonnika" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <span aria-hidden="true">/</span>
+    <a href="/atom.xml" target="_blank" rel="noopener noreferrer">RSS</a>
+    <span aria-hidden="true">/</span>
+    <a href="mailto:SunCanHelpU@outlook.com">Email</a>
+  </div>
+  <p class="colophon-copy">
+    &copy; 2026 Nonnika
+    <span aria-hidden="true">&middot;</span>
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+  </p>
+</footer>
+
+  
+<script src="/js/highlight.min.js"></script>
+
+  
+<script src="/js/highlightjs-line-numbers.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (typeof hljs === 'undefined') return;
+      document.querySelectorAll('.post-md pre > code:not(.hljs)').forEach(function (block) {
+        hljs.highlightElement(block);
+        if (typeof hljs.lineNumbersBlock === 'function') {
+          hljs.lineNumbersBlock(block);
+        }
+      });
+    });
+  </script>
+
+
+  </div>
+  <dialog id="searchDialog" class="search-dialog" closedby="any" aria-labelledby="searchDialogTitle" data-search-url="/search.json">
+  <div class="search-dialog-inner">
+    <div class="search-dialog-head">
+      <h1 id="searchDialogTitle" class="search-dialog-title">搜索文章</h1>
+      <button type="button" class="search-close" id="searchClose" aria-label="关闭搜索">关闭</button>
+    </div>
+
+    <search>
+      <label for="searchInput" class="visually-hidden">搜索文章标题或内容</label>
+      <div class="search-input-wrap">
+        <svg class="search-icon-input" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="输入关键词搜索标题或正文"
+          autocomplete="off"
+          autofocus
+        >
+      </div>
+    </search>
+
+    <div id="searchStatus" class="search-status" aria-live="polite">输入关键词开始搜索</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</dialog>
+
+  <script src="/js/search.js" defer></script>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

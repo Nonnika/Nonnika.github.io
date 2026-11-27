@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="robots" content="index, follow">
+  <meta name="color-scheme" content="light">
+
+  <!-- SEO: 搜索引擎验证 -->
+  <meta name="google-site-verification" content="m6tVLxlBhNiPB73JBlVS_E1wwVF81EA9Ts6_8jX_DBA">
+
+  <!-- Title -->
+  
+  <title>SDL入门 - Nonnika&#39;s Blog</title>
+
+  <!-- SEO: meta description -->
+  
+    
+    <meta name="description" content="我的 SDL3 之旅（面向 C 语言初学者）：DAY 1 认识基本结构和创建窗口 在上一篇文章中我们已经配置好了SDL3环境现在我们可以来写SDL3的代码了。 如果没有配置请转到环境配置  开发环境：Visual Studio 2022 基本框架 值得一提的是SDL3与SDL2不同，其舍弃了传统的main函数的入口模">
+  
+
+  <!-- SEO: meta keywords -->
+  
+    
+    
+    
+    
+      <meta name="keywords" content="C语言,SDL3,技术开发">
+    
+  
+
+  <!-- Open Graph -->
+  <meta name="description" content="我的 SDL3 之旅（面向 C 语言初学者）：DAY 1 认识基本结构和创建窗口 在上一篇文章中我们已经配置好了SDL3环境现在我们可以来写SDL3的代码了。 如果没有配置请转到环境配置  开发环境：Visual Studio 2022 基本框架 值得一提的是SDL3与SDL2不同，其舍弃了传统的main函数的入口模式，转而使用四个基本函数来处理程序的生命周期。下面我们来认识一下。 初始化函数">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SDL入门">
+<meta property="og:url" content="https://blog.liewyoung.top/2025/08/10/SDL%E5%85%A5%E9%97%A8/index.html">
+<meta property="og:site_name" content="Nonnika&#39;s Blog">
+<meta property="og:description" content="我的 SDL3 之旅（面向 C 语言初学者）：DAY 1 认识基本结构和创建窗口 在上一篇文章中我们已经配置好了SDL3环境现在我们可以来写SDL3的代码了。 如果没有配置请转到环境配置  开发环境：Visual Studio 2022 基本框架 值得一提的是SDL3与SDL2不同，其舍弃了传统的main函数的入口模式，转而使用四个基本函数来处理程序的生命周期。下面我们来认识一下。 初始化函数">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2025-08-10T15:26:54.000Z">
+<meta property="article:modified_time" content="2026-11-27T10:23:59.345Z">
+<meta property="article:author" content="Nonnika">
+<meta property="article:tag" content="C语言">
+<meta property="article:tag" content="SDL3">
+<meta name="twitter:card" content="summary">
+
+  <!-- Canonical -->
+  
+    <link rel="canonical" href="https://blog.liewyoung.top/2025/08/10/SDL入门/">
+  
+
+  <!-- RSS autodiscovery -->
+  <link rel="alternate" type="application/atom+xml" title="Nonnika&#39;s Blog" href="/atom.xml">
+
+  <!-- SEO: JSON-LD -->
+  
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "SDL入门",
+    "datePublished": "2025-08-10T23:26:54+08:00",
+    "dateModified": "2026-11-27T18:23:59+08:00",
+    "author": {
+      "@type": "Person",
+      "name": "Nonnika"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Nonnika&#39;s Blog"
+    },
+    "description": "我的 SDL3 之旅（面向 C 语言初学者）：DAY 1 认识基本结构和创建窗口 在上一篇文章中我们已经配置好了SDL3环境现在我们可以来写SDL3的代码了。 如果没有配置请转到环境配置  开发环境：Visual Studio 2022 基本框架 值得一提的是SDL3与SDL2不同，其舍弃了传统的main函数的入口模",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://blog.liewyoung.top/2025/08/10/SDL入门/"
+    }
+  }
+  </script>
+  
+
+  <!-- Favicon -->
+  <link rel="icon" href="/img/favicon.ico">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+
+  <!-- Typography: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+
+  <!-- Stylesheets -->
+  
+<link rel="stylesheet" href="/css/reset.css">
+
+  
+<link rel="stylesheet" href="/css/style.css">
+
+  
+<link rel="stylesheet" href="/css/markdown.css">
+
+  
+<link rel="stylesheet" href="/css/github.css">
+
+<meta name="generator" content="Hexo 7.3.0"></head>
+
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">跳至正文</a>
+  
+    <div class="reading-progress" aria-hidden="true"></div>
+  
+  <div class="site-shell">
+    <header class="site-rail" id="siteRail">
+  <div class="rail-identity">
+    <a class="rail-brand" href="/">Nonnika&#39;s Blog</a>
+    
+      <p class="rail-motto">The unexamined life is not worth living.</p>
+    
+  </div>
+
+  <nav class="rail-nav" aria-label="主导航">
+    <button
+      class="menu-button"
+      type="button"
+      popovertarget="site-menu"
+      popovertargetaction="toggle"
+      aria-controls="site-menu"
+      aria-expanded="false"
+    >菜单</button>
+
+    <ul id="site-menu" class="site-menu" popover="auto">
+      
+        <li>
+          <a href="/">文章</a>
+        </li>
+      
+        <li>
+          <a href="/archives">归档</a>
+        </li>
+      
+        <li>
+          <a href="/about">关于</a>
+        </li>
+      
+    </ul>
+  </nav>
+
+  <button type="button" class="rail-search" id="searchTrigger" aria-label="搜索文章">
+    <svg class="search-icon-btn" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+      <circle cx="11" cy="11" r="7"></circle>
+      <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+    </svg>
+    <span class="search-label">搜索</span>
+    <kbd class="search-shortcut" aria-hidden="true">⌘K</kbd>
+  </button>
+
+  
+    <nav class="rail-toc" aria-label="文章目录">
+      <p class="rail-toc-title">目录</p>
+      <ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9F%BA%E6%9C%AC%E6%A1%86%E6%9E%B6"><span class="toc-text">基本框架</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%88%9D%E5%A7%8B%E5%8C%96%E5%87%BD%E6%95%B0"><span class="toc-text">初始化函数</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%BA%8B%E4%BB%B6%E5%93%8D%E5%BA%94%E5%87%BD%E6%95%B0"><span class="toc-text">事件响应函数</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%B8%A7%E6%B8%B2%E6%9F%93%E5%87%BD%E6%95%B0%EF%BC%88%E4%B8%BB%E5%87%BD%E6%95%B0%EF%BC%89"><span class="toc-text">帧渲染函数（主函数）</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%90%8E%E5%A4%84%E7%90%86%E5%87%BD%E6%95%B0"><span class="toc-text">后处理函数</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%88%9B%E5%BB%BA%E7%AA%97%E5%8F%A3"><span class="toc-text">创建窗口</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E5%89%8D%E7%BD%AE%E6%9D%A1%E4%BB%B6"><span class="toc-text">前置条件</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E7%9F%A5%E8%AF%86%E8%A1%A5%E5%85%85"><span class="toc-text">知识补充</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B9%A6%E5%86%99%E4%BB%A3%E7%A0%81"><span class="toc-text">书写代码</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E5%90%8E%E9%9D%A2"><span class="toc-text">写在后面</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#Q-A"><span class="toc-text">Q&amp;A</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%84%9F%E5%8F%97"><span class="toc-text">感受</span></a></li></ol></li></ol>
+    </nav>
+  
+</header>
+
+    <main id="main-content" class="site-canvas" tabindex="-1">
+      
+<article class="post-article">
+  <header class="post-head">
+    <h1 class="post-title">SDL入门</h1>
+    <div class="post-meta">
+      <time datetime="2025-08-10">2025.08.10</time>
+      
+      <span aria-hidden="true">&middot;</span>
+      <span><a href="/categories/%E6%8A%80%E6%9C%AF%E5%BC%80%E5%8F%91/">技术开发</a></span>
+      
+      <span aria-hidden="true">&middot;</span>
+      <span class="tabular-num">约 10 分钟</span>
+    </div>
+  </header>
+
+  <div class="post-md"><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><blockquote>
+<p><strong>我的 SDL3 之旅（面向 C 语言初学者）：DAY 1 认识基本结构和创建窗口</strong></p>
+<p>在上一篇文章中我们已经配置好了SDL3环境现在我们可以来写SDL3的代码了。<br>
+如果没有配置请转到<a target="_blank" rel="noopener" href="https://blog.csdn.net/qq_55207559/article/details/148028217?spm=1001.2014.3001.5501">环境配置</a></p>
+</blockquote>
+<p><strong>开发环境</strong>：Visual Studio 2022</p>
+<h2 id="基本框架">基本框架</h2>
+<p>值得一提的是SDL3与SDL2不同，其舍弃了传统的<code>main</code>函数的入口模式，转而使用四个基本函数来处理程序的生命周期。下面我们来认识一下。</p>
+<h3 id="初始化函数">初始化函数</h3>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs c">SDL_AppResult <span class="hljs-title function_">SDL_AppInit</span><span class="hljs-params">(<span class="hljs-type">void</span>** appstate, <span class="hljs-type">int</span> argc, <span class="hljs-type">char</span>* argv[])</span><br></code></pre></td></tr></table></figure>
+<p>这个函数会在程序开始执行时运行一次，如果学过<strong>OOP</strong>的编程语言可以把这个类比成类的<strong>构造函数</strong>其只会执行一次。</p>
+<h4 id="参数解释">参数解释</h4>
+<p><code>void** appstate</code>首先是一个二级指针，其指向的指针是一个结构体指针，其的作用主要是管理程序的相关状态。里面可以管理如**窗口（window）、渲染器（renderer）**一类的状态信息。</p>
+<p><code>int argc, char* argv[]</code>这些是C/C++的传统命令行参数。</p>
+<h3 id="事件响应函数">事件响应函数</h3>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs c">SDL_AppResult <span class="hljs-title function_">SDL_AppEvent</span><span class="hljs-params">(<span class="hljs-type">void</span>* appstate,SDL_Event* event)</span><br></code></pre></td></tr></table></figure>
+<p>这个函数会在有<strong>事件</strong>（如鼠标点击、键盘输入、QUIT退出）时调用。</p>
+<h4 id="参数解释-2">参数解释</h4>
+<p><code>void* appstate</code>是一个指针传入APP的状态管理参数<br>
+<code>SDL_Event* event</code> 负责传入APP当前响应的事件</p>
+<h3 id="帧渲染函数（主函数）">帧渲染函数（主函数）</h3>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs c">SDL_AppResult <span class="hljs-title function_">SDL_AppIterate</span><span class="hljs-params">(<span class="hljs-type">void</span>* appstate)</span><br></code></pre></td></tr></table></figure>
+<p>这个函数会在每一帧运行一次，有点类似传统的<code>while</code>死循环方法。<br>
+里面会处理你程序运行时的各种事件，当然也包括图形渲染。</p>
+<h3 id="后处理函数">后处理函数</h3>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs c"><span class="hljs-type">void</span> <span class="hljs-title function_">SDL_AppQuit</span><span class="hljs-params">(<span class="hljs-type">void</span>* appstate,SDL_AppResult result)</span><br></code></pre></td></tr></table></figure>
+<p>这个函数会在程序生命结束时调用，SDL会帮我们清理渲染和屏幕。同样的学过<strong>OOP</strong>编程语言的可以拿<strong>析构函数类比</strong></p>
+<h4 id="参数解释-3">参数解释</h4>
+<p><code>SDL_AppResult result</code>这个会传入程序的运行结果，如<code>SUCCESS</code>或者<code>FAILURE</code></p>
+<h2 id="创建窗口">创建窗口</h2>
+<h3 id="前置条件">前置条件</h3>
+<ul>
+<li>安装了SDL3环境</li>
+<li>具备基本的C/C++知识</li>
+</ul>
+<h3 id="知识补充">知识补充</h3>
+<ul>
+<li><strong>屏幕坐标系</strong></li>
+</ul>
+<blockquote>
+<p>屏幕坐标系是建立在屏幕上的二维坐标系，以像素为单位。屏幕的左上角为原点，水平方向为X轴，向右为正；垂直方向为Y轴，向下为正。</p>
+</blockquote>
+<ul>
+<li><strong>计算机是如何渲染视频的</strong></li>
+</ul>
+<blockquote>
+<p>我们看到的视频实际上是由一系列连续的图像形成的，我们把每一张图像叫做帧（frame）</p>
+</blockquote>
+<h3 id="书写代码">书写代码</h3>
+<p>首先定义宏来启用新式写法</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs c"><span class="hljs-meta">#<span class="hljs-keyword">define</span> SDL_MAIN_USE_CALLBACKS 1</span><br></code></pre></td></tr></table></figure>
+<p>现在引入头文件</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs c"><span class="hljs-meta">#<span class="hljs-keyword">include</span><span class="hljs-string">&lt;SDL3/SDL.h&gt;</span></span><br><span class="hljs-meta">#<span class="hljs-keyword">include</span><span class="hljs-string">&lt;SDL3/SDL_main.h&gt;</span></span><br></code></pre></td></tr></table></figure>
+<p>创建窗口也遵循传统的 '声明-初始-使用' 的基本形式。<br>
+现在定义两个全局变量</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs c"><span class="hljs-type">static</span> SDL_Window* window = <span class="hljs-literal">NULL</span>;<br><span class="hljs-type">static</span> SDL_Renderer* renderer = <span class="hljs-literal">NULL</span>;<br></code></pre></td></tr></table></figure>
+<p>现在我们可以开始写第一个函数了</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><code class="hljs c">SDL_AppResult <span class="hljs-title function_">SDL_AppInit</span><span class="hljs-params">(<span class="hljs-type">void</span>** appstate, <span class="hljs-type">int</span> argc, <span class="hljs-type">char</span>* argv[])</span> &#123;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>首先我们需要调用<br>
+<code>SDL_SetAppMetadata( )</code>函数来初始化程序的名称等。</p>
+<blockquote>
+<p><code>SDL_SetAppMetadata</code>拥有三个参数（程序名称，版本信息，标识符）用于设置APP的元数据</p>
+</blockquote>
+<p>这里使用官方的Demo名称</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs c">SDL_SetAppMetadata(<span class="hljs-string">&quot;Example Renderer Clear&quot;</span>, <span class="hljs-string">&quot;1.0&quot;</span>, <span class="hljs-string">&quot;com.example.renderer-clear&quot;</span>);<br></code></pre></td></tr></table></figure>
+<p>下面来初始化窗口和渲染器</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><code class="hljs c"><span class="hljs-keyword">if</span> (!SDL_Init(SDL_INIT_VIDEO)) &#123;<br>		SDL_Log(<span class="hljs-string">&quot;Couldn&#x27;t initialize SDL :%s&quot;</span>, SDL_GetError());<br>		<span class="hljs-keyword">return</span> SDL_APP_FAILURE;<br>	&#125;<br><span class="hljs-comment">/*此处Windowsflag参数被设置为0 表示默认设置*/</span><br>	<span class="hljs-keyword">if</span> (!SDL_CreateWindowAndRenderer(<span class="hljs-string">&quot;examples/renderer/clear&quot;</span>, <span class="hljs-number">640</span>, <span class="hljs-number">480</span>, <span class="hljs-number">0</span>,&amp;window ,&amp;renderer)) &#123;<br>		SDL_Log(<span class="hljs-string">&quot;Couldn&#x27;t create window/renderer %s&quot;</span>, SDL_GetError());<br>		<span class="hljs-keyword">return</span> SDL_APP_FAILURE;<br>	&#125;<br></code></pre></td></tr></table></figure>
+<blockquote>
+<p>这里使用了<code>SDL_Init()</code>和<code>SDL_CreateWindowAndRenderer()</code>其实我们可以顾名思义一个是用来初始化权限的一个是用来创建窗口和渲染器的。<br>
+<code>SDL_GetError()</code>会返回字符串内容是错误信息。<br>
+<code>SDL_Log()</code>是SDL内置的日志打印函数。</p>
+</blockquote>
+<p>这里需要提一下<code>SDL_Init()</code>函数是使用 <code>|</code> 按位或运算符来申请多个权限的比如</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><code class="hljs c">SDL_Init(SDL_INIT_VIDEO|SDL_INIT_AUDIO);<br></code></pre></td></tr></table></figure>
+<p>下面是完整代码</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><code class="hljs c"><span class="hljs-comment">/*这个函数会在开始时执行一次*/</span><br>SDL_AppResult <span class="hljs-title function_">SDL_AppInit</span><span class="hljs-params">(<span class="hljs-type">void</span>** appstate, <span class="hljs-type">int</span> argc, <span class="hljs-type">char</span>* argv[])</span> &#123;<br>	<br>	<span class="hljs-comment">/*设置元数据*/</span><br>	SDL_SetAppMetadata(<span class="hljs-string">&quot;Example Renderer Clear&quot;</span>, <span class="hljs-string">&quot;1.0&quot;</span>, <span class="hljs-string">&quot;com.example.renderer-clear&quot;</span>);<br><br>	<span class="hljs-keyword">if</span> (!SDL_Init(SDL_INIT_VIDEO)) &#123;<br>		SDL_Log(<span class="hljs-string">&quot;Couldn&#x27;t initialize SDL :%s&quot;</span>, SDL_GetError());<br>		<span class="hljs-keyword">return</span> SDL_APP_FAILURE;<br>	&#125;<br><span class="hljs-comment">/*此处Windowsflag参数被设置为0 表示默认设置*/</span><br>	<span class="hljs-keyword">if</span> (!SDL_CreateWindowAndRenderer(<span class="hljs-string">&quot;examples/renderer/clear&quot;</span>, <span class="hljs-number">640</span>, <span class="hljs-number">480</span>, <span class="hljs-number">0</span>,&amp;window ,&amp;renderer)) &#123;<br>		SDL_Log(<span class="hljs-string">&quot;Couldn&#x27;t create window/renderer %s&quot;</span>, SDL_GetError());<br>		<span class="hljs-keyword">return</span> SDL_APP_FAILURE;<br>	&#125;<br><br>	<span class="hljs-keyword">return</span> SDL_APP_CONTINUE;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>下面的函数很简单先略过</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><code class="hljs c"><span class="hljs-comment">/*这个函数会在有事件（如：鼠标、键盘输入）时调用*/</span><br>SDL_AppResult <span class="hljs-title function_">SDL_AppEvent</span><span class="hljs-params">(<span class="hljs-type">void</span>* appstate, SDL_Event* event)</span> &#123;<br><br>	<span class="hljs-keyword">if</span> (event-&gt;type == SDL_EVENT_QUIT) &#123;<br>		<span class="hljs-keyword">return</span> SDL_APP_SUCCESS; <span class="hljs-comment">/*向操作系统传递程序成功执行*/</span><br>	&#125;<br>	<span class="hljs-keyword">return</span> SDL_APP_CONTINUE;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>下面开始主函数<code>SDL_AppResult SDL_AppIterate(void* appstate)</code></p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br></pre></td><td class="code"><pre><code class="hljs c"><span class="hljs-comment">/*下面设置渲染器*/</span><br>SDL_AppResult <span class="hljs-title function_">SDL_AppIterate</span><span class="hljs-params">(<span class="hljs-type">void</span>* appstate)</span>&#123;<br>	SDL_SetRenderDrawColorFloat(renderer, <span class="hljs-number">255</span>, <span class="hljs-number">255</span>, <span class="hljs-number">255</span>, SDL_ALPHA_OPAQUE_FLOAT);<br><br>	<span class="hljs-comment">/*下面clear上一次渲染的内容*/</span><br>	SDL_RenderClear(renderer);<br><br>	<span class="hljs-comment">/*现在把新的渲染器放到屏幕上*/</span><br>	SDL_RenderPresent(renderer);<br><br>	<span class="hljs-keyword">return</span> SDL_APP_CONTINUE;<br>&#125;<br></code></pre></td></tr></table></figure>
+<p>现在解释一下<code>SDL_SetRenderDrawColorFloat()</code>函数其接受渲染器和颜色（RGB）来设置渲染器颜色。<code>SDL_ALPHA_OPAQUE_FLOAT</code>是一个官方宏，表示不透明且是浮点型的参数。</p>
+<p>最后结尾</p>
+<figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs c"><span class="hljs-type">void</span> <span class="hljs-title function_">SDL_AppQuit</span><span class="hljs-params">(<span class="hljs-type">void</span>* appstate,SDL_AppResult result)</span> &#123;<br>	<span class="hljs-comment">/*pass*/</span><br>&#125;<br></code></pre></td></tr></table></figure>
+<h2 id="写在后面">写在后面</h2>
+<h3 id="Q-A">Q&amp;A</h3>
+<p><strong>为什么第一个<code>SDL_AppResult SDL_AppInit(void** appstate, int argc, char* argv[])</code>的<code>appstate</code>参数是二级指针？</strong></p>
+<blockquote>
+<p>因为这个函数是初始化函数，其目的是为了储存开发创建的<strong>状态对象</strong><br>
+其他函数只会修改这个对象的内容而不是这个对象所以是一级指针</p>
+</blockquote>
+<p><strong>为什么没有使用<code>appstate</code>参数？</strong></p>
+<blockquote>
+<p>官方说法是<code>appstate</code>会更方便开发者管理，尤其对于大项目，但是我使用着十分麻烦，而且我们就只是创建一个窗口，所以没有使用。</p>
+</blockquote>
+<p><strong>你说话好啰嗦啊？</strong></p>
+<blockquote>
+<p>你真是个小天才（开玩笑）<br>
+其实主要面向的是刚学完C语言（不严谨就是会一点）的想图形化的同学写的。</p>
+</blockquote>
+<h3 id="感受">感受</h3>
+<p>本人技术也不是很好，但还是想说两句。<br>
+学习这个SDL3其实最好的教程已经放在官方的Demo里面了，所以剩下的就是啃接口文档了。</p>
+<p><em><strong>如有不妥，敬请指教</strong></em></p>
+</div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {
+        var options = {
+            selector: '.gallery-item'
+        };
+        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);
+        }</script></div>
+
+  
+  <div class="post-foot">
+    
+    <div class="post-tags">
+      
+        <a href="/tags/C%E8%AF%AD%E8%A8%80/">#C语言</a>
+      
+        <a href="/tags/SDL3/">#SDL3</a>
+      
+    </div>
+    
+
+    
+    <nav class="post-nav" aria-label="相邻文章">
+      <div class="post-nav-item">
+        
+        <span class="post-nav-dir">&larr; 上一篇</span>
+        <a class="post-nav-link" href="/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86-2/">资源整理_2</a>
+        
+      </div>
+      <div class="post-nav-item post-nav-next">
+        
+        <span class="post-nav-dir">下一篇 &rarr;</span>
+        <a class="post-nav-link" href="/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86/">资源整理</a>
+        
+      </div>
+    </nav>
+    
+  </div>
+  
+</article>
+
+
+    </main>
+    <footer class="site-colophon">
+  <div class="colophon-links">
+    <a href="https://github.com/Nonnika" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <span aria-hidden="true">/</span>
+    <a href="/atom.xml" target="_blank" rel="noopener noreferrer">RSS</a>
+    <span aria-hidden="true">/</span>
+    <a href="mailto:SunCanHelpU@outlook.com">Email</a>
+  </div>
+  <p class="colophon-copy">
+    &copy; 2026 Nonnika
+    <span aria-hidden="true">&middot;</span>
+    <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>
+  </p>
+</footer>
+
+  
+<script src="/js/highlight.min.js"></script>
+
+  
+<script src="/js/highlightjs-line-numbers.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (typeof hljs === 'undefined') return;
+      document.querySelectorAll('.post-md pre > code:not(.hljs)').forEach(function (block) {
+        hljs.highlightElement(block);
+        if (typeof hljs.lineNumbersBlock === 'function') {
+          hljs.lineNumbersBlock(block);
+        }
+      });
+    });
+  </script>
+
+
+  </div>
+  <dialog id="searchDialog" class="search-dialog" closedby="any" aria-labelledby="searchDialogTitle" data-search-url="/search.json">
+  <div class="search-dialog-inner">
+    <div class="search-dialog-head">
+      <h1 id="searchDialogTitle" class="search-dialog-title">搜索文章</h1>
+      <button type="button" class="search-close" id="searchClose" aria-label="关闭搜索">关闭</button>
+    </div>
+
+    <search>
+      <label for="searchInput" class="visually-hidden">搜索文章标题或内容</label>
+      <div class="search-input-wrap">
+        <svg class="search-icon-input" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="输入关键词搜索标题或正文"
+          autocomplete="off"
+          autofocus
+        >
+      </div>
+    </search>
+
+    <div id="searchStatus" class="search-status" aria-live="polite">输入关键词开始搜索</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</dialog>
+
+  <script src="/js/search.js" defer></script>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>
