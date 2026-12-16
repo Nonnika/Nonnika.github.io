@@ -6,6 +6,15 @@
   <meta name="robots" content="index, follow">
   <meta name="color-scheme" content="light">
 
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      if (sessionStorage.getItem('kian-page-transition') === '1') {
+        document.documentElement.classList.add('is-navigating');
+      }
+    } catch (e) {}
+  </script>
+
   <!-- SEO: 搜索引擎验证 -->
   <meta name="google-site-verification" content="m6tVLxlBhNiPB73JBlVS_E1wwVF81EA9Ts6_8jX_DBA">
 
@@ -63,13 +72,18 @@
 
   <!-- Stylesheets -->
   
-  <link rel="stylesheet" href="/css/reset.css?v=20261216223402">
-  <link rel="stylesheet" href="/css/style.css?v=20261216223402">
-  <link rel="stylesheet" href="/css/markdown.css?v=20261216223402">
-  <link rel="stylesheet" href="/css/github.css?v=20261216223402">
+  <link rel="stylesheet" href="/css/reset.css?v=20261216224255">
+  <link rel="stylesheet" href="/css/style.css?v=20261216224255">
+  <link rel="stylesheet" href="/css/markdown.css?v=20261216224255">
+  <link rel="stylesheet" href="/css/github.css?v=20261216224255">
 <meta name="generator" content="Hexo 7.3.0"></head>
 
 <body>
+  <div class="page-loader" aria-hidden="true">
+    <div class="page-loader-dots">
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
   <a href="#main-content" class="skip-link visually-hidden">跳至正文</a>
   
   <div class="site-shell">
@@ -110,6 +124,23 @@
         <li>
           <a href="/about">关于</a>
         </li>
+      
+      
+        <li class="menu-extra menu-divider" role="presentation"></li>
+        <li class="menu-extra menu-section-title">系列文章</li>
+        
+          <li class="menu-extra">
+            <a href="/tags/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86/">资源整理</a>
+          </li>
+        
+          <li class="menu-extra">
+            <a href="/tags/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D/">比较有意思的话</a>
+          </li>
+        
+          <li class="menu-extra">
+            <a href="/tags/Agent/">Agent</a>
+          </li>
+        
       
     </ul>
   </nav>
@@ -229,7 +260,7 @@
 </dialog>
 
   
-  <script src="/js/search.js?v=20261216223402" defer></script>
-  <script src="/js/main.js?v=20261216223402" defer></script>
+  <script src="/js/search.js?v=20261216224255" defer></script>
+  <script src="/js/main.js?v=20261216224255" defer></script>
 </body>
 </html>

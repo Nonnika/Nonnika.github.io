@@ -1,6 +1,30 @@
 (function () {
   'use strict';
 
+  /* ── 0. Page Loader (shown during client-side navigation) ── */
+  const pageRoot = document.documentElement;
+  if (pageRoot.classList.contains('is-navigating')) {
+    const startLoaderHide = function () {
+      window.setTimeout(function () {
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            pageRoot.classList.remove('is-navigating');
+            try {
+              sessionStorage.removeItem('kian-page-transition');
+            } catch (e) {
+              // ignore
+            }
+          });
+        });
+      }, 140);
+    };
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', startLoaderHide);
+    } else {
+      startLoaderHide();
+    }
+  }
+
   /* ── 1. Split-Rail / Mobile Popover Navigation Sync ── */
   const rail = document.getElementById('siteRail');
   if (rail) {
@@ -176,4 +200,67 @@
 
     container.appendChild(btn);
   });
+
+  /* ── 4. Internal Link Page Transition ── */
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!prefersReducedMotion) {
+    let isLeaving = false;
+
+    document.addEventListener('click', function (event) {
+      if (
+        isLeaving ||
+        event.defaultPrevented ||
+        event.button !== 0 ||
+        event.metaKey ||
+        event.ctrlKey ||
+        event.shiftKey ||
+        event.altKey
+      ) {
+        return;
+      }
+
+      const link = event.target.closest ? event.target.closest('a[href]') : null;
+      if (!link) return;
+      if (link.target && link.target !== '_self') return;
+      if (link.hasAttribute('download')) return;
+      if (link.getAttribute('rel') === 'external') return;
+
+      const rawHref = link.getAttribute('href');
+      if (!rawHref || rawHref.charAt(0) === '#') return;
+
+      let url;
+      try {
+        url = new URL(link.href, window.location.href);
+      } catch (e) {
+        return;
+      }
+
+      if (url.origin !== window.location.origin) return;
+      if (url.pathname === window.location.pathname && url.search === window.location.search) return;
+
+      event.preventDefault();
+      isLeaving = true;
+      document.documentElement.classList.add('is-page-leaving');
+      try {
+        sessionStorage.setItem('kian-page-transition', '1');
+      } catch (e) {
+        // ignore
+      }
+      window.setTimeout(function () {
+        window.location.href = url.href;
+      }, 150);
+    });
+
+    window.addEventListener('pageshow', function (event) {
+      if (event.persisted) {
+        isLeaving = false;
+        document.documentElement.classList.remove('is-page-leaving', 'is-navigating');
+        try {
+          sessionStorage.removeItem('kian-page-transition');
+        } catch (e) {
+          // ignore
+        }
+      }
+    });
+  }
 })();

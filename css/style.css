@@ -106,6 +106,101 @@
     pointer-events: none;
   }
 
+  /* ── Page Loader: Four Staggered Dots ── */
+  .page-loader {
+    position: fixed;
+    inset: 0;
+    z-index: 2500;
+    display: grid;
+    place-items: center;
+    background-color: var(--bg);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 240ms var(--ease-out), visibility 0s linear 240ms;
+  }
+
+  .is-navigating .page-loader {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 140ms linear;
+  }
+
+  .page-loader-dots {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    block-size: 24px;
+  }
+
+  .page-loader-dots span {
+    inline-size: 7px;
+    block-size: 7px;
+    border-radius: 50%;
+    background-color: var(--ink);
+    animation: page-loader-pulse 900ms var(--ease-out) infinite;
+  }
+
+  .page-loader-dots span:nth-child(odd) {
+    translate: 0 -5px;
+  }
+
+  .page-loader-dots span:nth-child(even) {
+    translate: 0 5px;
+  }
+
+  .page-loader-dots span:nth-child(1) {
+    animation-delay: 0ms;
+  }
+
+  .page-loader-dots span:nth-child(2) {
+    animation-delay: 120ms;
+  }
+
+  .page-loader-dots span:nth-child(3) {
+    animation-delay: 240ms;
+  }
+
+  .page-loader-dots span:nth-child(4) {
+    animation-delay: 360ms;
+  }
+
+  @keyframes page-loader-pulse {
+    0%,
+    60%,
+    100% {
+      opacity: 0.18;
+      scale: 0.7;
+    }
+    30% {
+      opacity: 1;
+      scale: 1;
+    }
+  }
+
+  /* ── Page Transition ── */
+  @keyframes page-enter {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .site-canvas {
+    animation: page-enter 420ms var(--ease-out) both;
+  }
+
+  .is-page-leaving .site-canvas {
+    animation: none;
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity 150ms ease-in, transform 150ms ease-in;
+  }
+
   @media (prefers-reduced-motion: no-preference) {
     @supports (animation-timeline: scroll()) {
       @keyframes grow-progress {
@@ -157,12 +252,11 @@
 
   .rail-brand {
     display: inline-flex;
-    align-items: baseline;
-    font-size: 1.125rem;
-    font-weight: 700;
-    letter-spacing: -0.025em;
+    align-items: stretch;
+    gap: 5px;
     color: var(--ink);
     white-space: nowrap;
+    line-height: 1;
     transition: opacity var(--duration-fast) var(--ease-out);
   }
 
@@ -170,7 +264,50 @@
     opacity: 0.65;
   }
 
-  .rail-motto,
+  .rail-brand-initial {
+    font-size: 2.25rem;
+    font-weight: 800;
+    line-height: 0.8;
+    letter-spacing: -0.06em;
+  }
+
+  .rail-brand-stack {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-block: 1px;
+  }
+
+  .rail-brand-rest {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    line-height: 1.1;
+    text-transform: uppercase;
+  }
+
+  .rail-motto {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-family: var(--font-mono);
+    font-size: 0.625rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .rail-motto::before {
+    content: "";
+    inline-size: 8px;
+    block-size: 1px;
+    background-color: var(--border-strong);
+    flex-shrink: 0;
+  }
+
   .rail-series,
   .rail-toc,
   .search-label,
@@ -258,6 +395,21 @@
     color: var(--ink);
     font-weight: 600;
     background-color: var(--bg-subtle);
+  }
+
+  .site-menu .menu-divider {
+    block-size: 1px;
+    margin: 6px 0;
+    padding: 0;
+    background-color: var(--border);
+  }
+
+  .site-menu .menu-section-title {
+    padding: 8px 12px 4px;
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: var(--ink-muted);
+    letter-spacing: 0.08em;
   }
 
   /* ── Main Writing Canvas ── */
@@ -418,6 +570,10 @@
     }
 
     .site-rail.is-desktop .site-menu::backdrop {
+      display: none;
+    }
+
+    .site-rail.is-desktop .site-menu .menu-extra {
       display: none;
     }
 
