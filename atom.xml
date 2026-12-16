@@ -8,27 +8,67 @@
   <link href="https://blog.liewyoung.top/" rel="alternate"/>
   <link href="https://blog.liewyoung.top/atom.xml" rel="self"/>
   <rights>All rights reserved 2026, Nonnika</rights>
-  <subtitle>The unexamined life is not worth living.</subtitle>
-  <title>Nonnika's Blog</title>
-  <updated>2026-11-27T10:24:48.393Z</updated>
+  <subtitle>
+    <![CDATA[Trick & Trait]]>
+  </subtitle>
+  <title>Kian</title>
+  <updated>2026-12-16T14:32:34.728Z</updated>
   <entry>
     <author>
       <name>Nonnika</name>
     </author>
-    <category term="思考随笔" scheme="https://blog.liewyoung.top/categories/%E6%80%9D%E8%80%83%E9%9A%8F%E7%AC%94/"/>
-    <category term="自我认知" scheme="https://blog.liewyoung.top/tags/%E8%87%AA%E6%88%91%E8%AE%A4%E7%9F%A5/"/>
-    <category term="随笔" scheme="https://blog.liewyoung.top/tags/%E9%9A%8F%E7%AC%94/"/>
+    <category term="技术开发" scheme="https://blog.liewyoung.top/categories/%E6%8A%80%E6%9C%AF%E5%BC%80%E5%8F%91/"/>
+    <category term="Agent" scheme="https://blog.liewyoung.top/tags/Agent/"/>
     <content>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><blockquote><p>行动与停止谁是最优解？直接与委婉谁又能抉择？</p></blockquote><p>是应该相信大众还是相信自己？尊重与忽视，勇气与体面，前进与停滞，每一个都令人苦恼，每一个都有无限可能，我们如何做出决定？如何成为自我？这是一个永无止境的问题，令我苦恼。</p><p>学着软件工程，自然是我热爱的专业，但是代码敲的越来越快，离人却越来越远，对自己要求越来越高，对别人却也使用了自己的原则，为什么？有时候感觉到孤独，人似乎离我很近，但是又离我很远。</p><p>我显然不是一个聪明的人，也不是一个能言善辩的人，我似乎也没什么优点。我每次看到少年成名，我都很羡慕和焦虑，我既没有优越的家境，也没有出众的技能，越是成长越是意识到这一点。</p><p>现在回想初中的梦想，曾经的朋友，我真的还是我吗？看向镜子，我已成长许多，看向内心，我似乎失去自己的未来……</p><p>我遇到过很多困难，似乎都被我解决了，但是他们真的被解决了吗？还是他们已经成为我的一部分了呢？</p><blockquote><p>事在人为，顺势而为，有所大为，敢于不为</p></blockquote></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><!-- 在这里开始写 Agent 栏目的第一篇文章 --></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
     </content>
-    <id>https://blog.liewyoung.top/2026/10/12/%E8%8B%A6%E6%81%BC/</id>
-    <link href="https://blog.liewyoung.top/2026/10/12/%E8%8B%A6%E6%81%BC/"/>
-    <published>2026-10-12T13:04:58.000Z</published>
+    <id>https://blog.liewyoung.top/2026/12/16/Agent-%E4%B8%93%E6%A0%8F/</id>
+    <link href="https://blog.liewyoung.top/2026/12/16/Agent-%E4%B8%93%E6%A0%8F/"/>
+    <published>2026-12-16T14:32:25.000Z</published>
     <summary>
       <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
     </summary>
-    <title>苦恼</title>
-    <updated>2026-11-27T10:24:48.393Z</updated>
+    <title>Agent 专栏</title>
+    <updated>2026-12-16T14:32:34.728Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Nonnika</name>
+    </author>
+    <category term="阅读与资源" scheme="https://blog.liewyoung.top/categories/%E9%98%85%E8%AF%BB%E4%B8%8E%E8%B5%84%E6%BA%90/"/>
+    <category term="资源整理" scheme="https://blog.liewyoung.top/tags/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86/"/>
+    <category term="工具" scheme="https://blog.liewyoung.top/tags/%E5%B7%A5%E5%85%B7/"/>
+    <content>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><blockquote><p>道在日新，艺亦须日新，新者生机也；不新则死。</p><p>-- 徐悲鸿</p></blockquote><p>自上一期的资源分享已经过去非常久远了，LLM （大语言模型）也出现了长足的进步，现在回想 2022 年第一次和 ChatGPT-3.5 对话，还是不禁感叹发展真的是日新月异。所以这一期就分享一些有用的AI工具吧。</p><h2 id="Skills">Skills</h2><blockquote><p>这还真是个好东西省下了我大量的时间</p></blockquote><ul><li><strong><a href="https://www.ui-skills.com/">ui-skills</a></strong> 让模型完成课设还在设计蓝紫色的页面吗？不如试试这个网址，一键发给 Agent 轻松设计好 UI。</li><li><strong><a href="https://github.com/Tencent/BrowserSkill">browser-use-skill</a></strong> 自动化操作浏览器，不管是整理资料还是重复填写表格处处快人一步。</li><li><strong><a href="https://github.com/nexu-io/openmotion">openmotion</a></strong> 利用原本的 UI 生成视频，让文本模型生成视频，As you want！</li></ul><h2 id="Agent-工具">Agent 工具</h2><ul><li><strong><a href="https://opencode.ai/">opencode</a></strong> TUI &amp; GUI 个人 Agent 工具 ，非常推荐购买 Go 套餐，10$ = 100$ Deepseek 额度。</li><li>Workbuddy 腾讯出品，不推荐付费</li><li><strong><a href="https://omp.sh/">omp</a></strong> 基于 PI 的 Agent 喜欢终端的人推荐</li></ul><hr><p>上一期：<a href="/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86%EF%BC%88%E4%BA%8C%EF%BC%89/">资源整理（二）</a></p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
+    </content>
+    <id>https://blog.liewyoung.top/2026/12/16/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86%EF%BC%88%E4%B8%89%EF%BC%89/</id>
+    <link href="https://blog.liewyoung.top/2026/12/16/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86%EF%BC%88%E4%B8%89%EF%BC%89/"/>
+    <published>2026-12-16T14:12:11.000Z</published>
+    <summary>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
+    </summary>
+    <title>资源整理（三）</title>
+    <updated>2026-12-16T14:32:46.835Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Nonnika</name>
+    </author>
+    <category term="阅读与资源" scheme="https://blog.liewyoung.top/categories/%E9%98%85%E8%AF%BB%E4%B8%8E%E8%B5%84%E6%BA%90/"/>
+    <category term="比较有意思的话" scheme="https://blog.liewyoung.top/tags/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D/"/>
+    <category term="读书笔记" scheme="https://blog.liewyoung.top/tags/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/"/>
+    <category term="摘录" scheme="https://blog.liewyoung.top/tags/%E6%91%98%E5%BD%95/"/>
+    <content>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><ul><li><p>一定不要忘记的是，你永远不可能别无选择，因为你至少可以选择什么都不做。 ——《博弈论》</p></li><li><p>我们的根本错觉是：总有一样东西会让我一直满足、永远快乐。 ——《纳瓦尔宝典》</p></li><li><p>我们从农业革命能学到的最重要一课，很可能就是物种演化上的成功并不代表个体的幸福。 ——《人类简史》</p></li><li><p>如果你能深入了解某个人，就不可能不对他产生好感。 ——《也许你该找个人聊聊》</p></li><li><p>影响大众想象力的不是事实本身，而是它所扩散和传播的方式。 ——《乌合之众》</p></li><li><p>人是爱自我解释的动物。擅长的时候，我们就说自己喜欢；不擅长的时候，我们就说自己没兴趣。 ——《认知觉醒（青少年版）》</p></li><li><p>你不知道的事比你知道的事更有意义。 ——《黑天鹅》</p></li><li><p>如果一个人在思考上接近完美，那么我很肯定他的情感绝不完美，因为你不能同时做好这两件事；思考和情感彼此互相阻碍着。 ——《分析心理学的理论与实践》</p></li><li><p>看似是人的问题，实则为情境问题。 ——《行为设计学：零成本改变》</p></li><li><p>创造性劳动是无法被强制榨取的，它必须在自由的状态下才能被激发。 ——《牛马游戏》</p></li><li><p>成功的关键并不在于做出正确判断，而在于避免做出错误判断。 ——《纳瓦尔宝典》</p></li><li><p>难的点不在于讲故事，而在于要让人相信。 ——《人类简史》</p></li><li><p>在群体中，蠢人、白痴和妒忌者不会再感到自己平庸和无能，而是产生了一种强烈、短暂却巨大的力量。 ——《乌合之众》</p></li><li><p>决定孩子行为的，不是孩子的经验，而是他从经验中得出的结论。 ——《自卑与超越》</p></li><li><p>多数人为了逃避真正的思考，愿意做任何事情。 ——《认知觉醒（青少年版）》</p></li><li><p>知识来源于经验，除此之外的都只能称之为信息。 ——《高敏感孩子的内心世界》</p></li><li><p>当机器完成所有工作时，谁应当获得回报？ ——《最后的经济》</p></li><li><p>改革需要理由，不改革却不需要任何理由。 ——《博弈论》</p></li><li><p>有时真正难相处的，是我们自己。 ——《也许你该找个人聊聊》</p></li><li><p>攻击性，不代表敌意，而代表一个人的生命力。 ——《弗洛伊德与为什么鸭》</p></li></ul><hr><p>上一期：<a href="/2025/10/14/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D%EF%BC%88%E4%B8%80%EF%BC%89/">比较有意思的话（一）</a></p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
+    </content>
+    <id>https://blog.liewyoung.top/2026/12/16/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D%EF%BC%88%E4%BA%8C%EF%BC%89/</id>
+    <link href="https://blog.liewyoung.top/2026/12/16/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D%EF%BC%88%E4%BA%8C%EF%BC%89/"/>
+    <published>2026-12-16T13:50:27.000Z</published>
+    <summary>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
+    </summary>
+    <title>比较有意思的话（二）</title>
+    <updated>2026-12-16T13:55:08.519Z</updated>
   </entry>
   <entry>
     <author>
@@ -57,16 +97,16 @@
     <category term="思考" scheme="https://blog.liewyoung.top/tags/%E6%80%9D%E8%80%83/"/>
     <category term="自我认知" scheme="https://blog.liewyoung.top/tags/%E8%87%AA%E6%88%91%E8%AE%A4%E7%9F%A5/"/>
     <content>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><p>什么是我呢？</p><p>这个问题很有意思，因为我们好像从来没有真正回答过它，但又一直在被别人回答。</p><p>你想想，从小到大，&quot;我&quot;这个东西一直在被<strong>标准</strong>定义。成绩好就是&quot;优秀的我&quot;，成绩差就是&quot;平庸的我&quot;。但我之前写过一个东西——80%的人考90分和98%的人考99分，那个&quot;优秀&quot;和&quot;平庸&quot;的标签真的有意义吗？所以第一个问题就来了：<strong>我们所认为的&quot;我&quot;，有多少是自己定义的，有多少是别人塞给你的？</strong></p><p>萨特说&quot;他人即地狱&quot;，但我现在越来越觉得，<strong>&quot;自身即地狱&quot;才是更深的陷阱</strong>。别人给你贴标签，你可以撕掉；但你自己给自己贴的标签，你根本意识不到它的存在。你以为你&quot;社恐&quot;、你&quot;不行&quot;、你&quot;平凡&quot;，但这些判断的<strong>评价体系</strong>是谁建立的？是你自己吗？还是你不知不觉间把大众的标准内化成了自己的声音？</p><p>这就跟AI那个辩题一样——你用农耕文明的标准看现代人，那人肯定是&quot;退化&quot;了；你用过去的评价体系看现在的自己，那你当然觉得自己不够好。<strong>但事物是发展的，评价体系也应当改进。</strong> 问题不在于&quot;我够不够好&quot;，而在于你拿什么尺子在量。</p><p>那把尺子扔掉之后呢？&quot;我&quot;到底剩下什么？</p><p>我觉得剩下的是<strong>内驱力</strong>。王阳明说&quot;心即理&quot;，海绵在海底待了五亿年不是因为它&quot;专注&quot;，而是因为它有种与生俱来的生存本能。人也一样，剥掉那些标签、成绩、社会评价之后，还有一个东西在推着你往前走——那个东西，可能才是&quot;我&quot;。</p><p>但说实话，找到这个东西并不容易。因为<strong>变化伴随着失去</strong>，你要重新定义自己，就意味着要丢掉旧的自己。那个&quot;好学生&quot;、&quot;乖孩子&quot;、&quot;社恐患者&quot;的壳，你真的舍得脱吗？大部分人说着要改变，却依然驻足原地，不是因为不想走，是因为怕疼。</p><p>所以&quot;什么是我&quot;这个问题，可能永远没有标准答案——这恰恰是好事。因为<strong>很多没有标准的东西，一旦被设置了标准，就死了</strong>。&quot;我&quot;应该是流动的，是在读书、创作、犯错、和人交流中不断重塑的东西。不是一个结论，而是一个<strong>过程</strong>。</p><p>今天的感悟就是这个：别急着定义自己。你不是一个名词，你是一个还没写完的动词。</p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><p>什么是我呢？</p><p>这个问题很有意思，因为我们好像从来没有真正回答过它，但又一直在被别人回答。</p><p>你想想，从小到大，&quot;我&quot;这个东西一直在被<strong>标准</strong>定义。成绩好就是&quot;优秀的我&quot;，成绩差就是&quot;平庸的我&quot;。但我之前写过一个东西——80%的人考90分和98%的人考99分，那个&quot;优秀&quot;和&quot;平庸&quot;的标签真的有意义吗？所以第一个问题就来了：<strong>我们所认为的&quot;我&quot;，有多少是自己定义的，有多少是别人塞给你的？</strong></p><p>萨特说&quot;他人即地狱&quot;，但我现在越来越觉得，<strong>&quot;自身即地狱&quot;才是更深的陷阱</strong>。别人给你贴标签，你可以撕掉；但你自己给自己贴的标签，你根本意识不到它的存在。你以为你&quot;社恐&quot;、你&quot;不行&quot;、你&quot;平凡&quot;，但这些判断的<strong>评价体系</strong>是谁建立的？是你自己吗？还是你不知不觉间把大众的标准内化成了自己的声音？</p><p>这就跟AI那个辩题一样——你用农耕文明的标准看现代人，那人肯定是&quot;退化&quot;了；你用过去的评价体系看现在的自己，那你当然觉得自己不够好。<strong>但事物是发展的，评价体系也应当改进。</strong> 问题不在于&quot;我够不够好&quot;，而在于你拿什么尺子在量。</p><p>那把尺子扔掉之后呢？&quot;我&quot;到底剩下什么？</p><p>我觉得剩下的是<strong>内驱力</strong>。王阳明说&quot;心即理&quot;，海绵在海底待了五亿年不是因为它&quot;专注&quot;，而是因为它有种与生俱来的生存本能。人也一样，剥掉那些标签、成绩、社会评价之后，还有一个东西在推着你往前走——那个东西，可能才是&quot;我&quot;。</p><p>但说实话，找到这个东西并不容易。因为<strong>变化伴随着失去</strong>，你要重新定义自己，就意味着要丢掉旧的自己。那个&quot;好学生&quot;、&quot;乖孩子&quot;、&quot;社恐患者&quot;的壳，你真的舍得脱吗？大部分人说着要改变，却依然驻足原地，不是因为不想走，是因为怕疼。</p><p>所以&quot;什么是我&quot;这个问题，可能永远没有标准答案——这恰恰是好事。因为<strong>很多没有标准的东西，一旦被设置了标准，就死了</strong>。&quot;我&quot;应该是流动的，是在读书、创作、犯错、和人交流中不断重塑的东西。不是一个结论，而是一个<strong>过程</strong>。</p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
     </content>
-    <id>https://blog.liewyoung.top/2026/03/05/%E4%BB%8A%E6%97%A5%E6%84%9F%E6%82%9F/</id>
-    <link href="https://blog.liewyoung.top/2026/03/05/%E4%BB%8A%E6%97%A5%E6%84%9F%E6%82%9F/"/>
+    <id>https://blog.liewyoung.top/2026/03/05/%E4%BB%80%E4%B9%88%E6%98%AF%E6%88%91/</id>
+    <link href="https://blog.liewyoung.top/2026/03/05/%E4%BB%80%E4%B9%88%E6%98%AF%E6%88%91/"/>
     <published>2026-03-05T14:22:42.000Z</published>
     <summary>
       <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
     </summary>
-    <title>今日感悟</title>
-    <updated>2026-11-27T10:24:45.688Z</updated>
+    <title>什么是我？</title>
+    <updated>2026-12-16T13:38:12.839Z</updated>
   </entry>
   <entry>
     <author>
@@ -156,7 +196,7 @@
     <category term="思考" scheme="https://blog.liewyoung.top/tags/%E6%80%9D%E8%80%83/"/>
     <category term="随笔" scheme="https://blog.liewyoung.top/tags/%E9%9A%8F%E7%AC%94/"/>
     <content>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><p>很多事情都有标准……吗？就拿一个经典的作文题目来说吧：</p><blockquote><p>“在世界上，你认为什么东西是廉价的？什么东西是宝贵的？”</p></blockquote><p>这个作文题目好吗？好，非常好。为什么好？因为这就是在说标准这个东西，题目建立了一种假设每个都有一个标准，这个标准会把东西划分成宝贵和廉价，同时每个人的标准可能不同。</p><p>这有两个问题：</p><ul><li>标准客观吗？</li><li>廉价和宝贵重要吗？</li></ul><p>因为题目假设就是每个人都具有不同的标准这个标准自然是不标准的（坏笑），但是这是一道题目他是有<strong>参考答案</strong>的，既然带<strong>参考</strong>两个字那他一定有一定的推荐倾向，就说<strong>他认为我们的标准应当向某个标准靠近</strong>，这就违背了题目。这是否让你想到了什么？<em><strong>很多没有标准的东西，在冥冥之中已经被大众设置了标准</strong></em>。</p><p>当然有很多东西与上面恰恰相反，下面我们来看第二个问题，<em>廉价和宝贵重要吗？</em> 自然是不重要的，为什么？我们以班级成绩（假设都是同一张试卷）为例，80% 的人考了 90 分，但是我们以前 2% 来发奖状，我们把标准设置成 “<strong>得到奖状的人是优秀的、奋进的</strong>”，但是真的是这样吗？假设现在另一个班，98% 的人考了 99 分，2% 的逆天（bushi）考了 100 分，这  2%  也得到了奖状，那他们用 <strong>优秀</strong> 来代表对吗？当然不对了！99 的 和 90 的自然不是一个水平，但是他们的标签 “宝贵” 、“廉价”、“优秀”、“平庸” 却是一样的，所以<em><strong>很多有标准的东西实际上并没有什么作用</strong></em>。</p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><p>很多事情都有标准……吗？就拿一个经典的作文题目来说吧：</p><blockquote><p>“在世界上，你认为什么东西是廉价的？什么东西是宝贵的？”</p></blockquote><p>这个作文题目好吗？好，非常好。为什么好？因为这就是在说标准这个东西，题目建立了一种假设每个都有一个标准，这个标准会把东西划分成宝贵和廉价，同时每个人的标准可能不同。</p><p>这有两个问题：</p><ul><li>标准客观吗？</li><li>廉价和宝贵重要吗？</li></ul><p>因为题目假设就是每个人都具有不同的标准这个标准自然是不标准的（坏笑），但是这是一道题目他是有<strong>参考答案</strong>的，既然带<strong>参考</strong>两个字那他一定有一定的推荐倾向，就说<strong>他认为我们的标准应当向某个标准靠近</strong>，这就违背了题目。这是否让你想到了什么？<em><strong>很多没有标准的东西，在冥冥之中已经被大众设置了标准</strong></em>。</p><p>当然有很多东西与上面恰恰相反，下面我们来看第二个问题，<em>廉价和宝贵重要吗？</em> 自然是不重要的，为什么？我们以班级成绩（假设都是同一张试卷）为例，80% 的人考了 90 分，但是我们以前 2% 来发奖状，我们把标准设置成 “<strong>得到奖状的人是优秀的、奋进的</strong>”，但是真的是这样吗？假设现在另一个班，98% 的人考了 99 分，2% 的逆天（bushi）考了 100 分，这  2%  也得到了奖状，那他们用 <strong>优秀</strong> 来代表对吗？当然不对了！99 的 和 90 的自然不是一个水平，但是他们的标签 “宝贵” 、“廉价”、“优秀”、“平庸” 却是一样的，所以<em><strong>很多有标准的东西实际上并没有什么作用</strong></em>。</p><p>说了这么多没有别的意思，我希望大家能够使用开放的心态看待自己，看待别人，少一些焦虑，多一些开放。不要过分的用别人的尺来衡量自己。我始终坚持一个观点<strong>人生怎么走都是对</strong>。</p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
     </content>
     <id>https://blog.liewyoung.top/2026/02/05/%E6%A0%87%E5%87%86/</id>
     <link href="https://blog.liewyoung.top/2026/02/05/%E6%A0%87%E5%87%86/"/>
@@ -165,26 +205,7 @@
       <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
     </summary>
     <title>标准</title>
-    <updated>2026-11-27T10:24:47.032Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Nonnika</name>
-    </author>
-    <category term="思考随笔" scheme="https://blog.liewyoung.top/categories/%E6%80%9D%E8%80%83%E9%9A%8F%E7%AC%94/"/>
-    <category term="思考" scheme="https://blog.liewyoung.top/tags/%E6%80%9D%E8%80%83/"/>
-    <category term="学习方法" scheme="https://blog.liewyoung.top/tags/%E5%AD%A6%E4%B9%A0%E6%96%B9%E6%B3%95/"/>
-    <content>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><blockquote><p>来自：Andy的观点</p></blockquote><h2 id="高效学习的深层逻辑：在无用之用、知行合一与认知共生中成长">高效学习的深层逻辑：在无用之用、知行合一与认知共生中成长</h2><p>近年来，“高效学习”成为热门话题，各类方法论层出不穷。然而，真正触及学习本质的路径，往往不在于技巧堆砌，而在于对学习本身的理解深度。有人提出一种看似“反效率”的高效学习观——强调疯狂阅读、创造作品、与善良高认知者交流。这一观点虽有其洞见，但也值得从哲学、科学、系统和实践四个层面深入剖析，并加以整合优化。</p><hr><h3 id="一、哲学视角：在“无用之用”中重构学习的意义">一、哲学视角：在“无用之用”中重构学习的意义</h3><p>庄子曰：“人皆知有用之用，而莫知无用之用也。”主张大量读书而不问目的，正是对“无用之用”的当代诠释。当我们放下功利心，以对话古人的姿态沉浸于文本，实则是在体验人类精神世界的丰富性。那些书中人物经历的挣扎、困惑与顿悟，远比一句提炼出的名言更接近智慧的本质。</p><p>然而，彻底否认目的性也可能走向虚无。海德格尔强调“此在”的筹划性——人生本就是带着关切（care）展开的存在。完全无目的的学习，容易陷入碎片化的信息漫游，缺乏整合力。真正的自由，不是拒绝目标，而是在广阔探索后，自主选择聚焦的方向。</p><p>因此，高效学习的第一重境界是：<strong>以开放之心广泛涉猎，在“无目的”中积累认知土壤；再以自觉之意深耕某一领域，在“有方向”中结出思想果实</strong>。</p><hr><h3 id="二、学科原理：认知科学验证“读—创—验”的闭环">二、学科原理：认知科学验证“读—创—验”的闭环</h3><p>认知心理学研究表明，知识的内化需经历“输入—加工—输出—反馈”四个阶段。单纯阅读属于浅层编码，而创作（写作、编程、设计等）迫使大脑进行深度加工，触发“生成效应”（Generation Effect），显著提升记忆与理解。</p><p>王阳明所说的“知行合一”，在现代神经科学中有其对应机制：行动会激活前额叶与运动皮层的协同，使抽象概念与具体情境绑定，形成可迁移的“情境化知识”。纸上谈兵之所以无效，正是因为缺少了这一神经重塑过程。</p><p>同时，社会学习理论指出，高质量的社会互动是认知发展的催化剂。但关键不在对方是否“善良”，而在于交流是否具备<strong>认知异质性</strong>与<strong>心理安全性</strong>。一个善于提问、能激发反思的对话者，哪怕观点相左，也可能带来更大成长。</p><p>因此，高效学习的第二重支撑是：<strong>构建“广读—深思—创作—反馈”的认知闭环，并在安全而多元的对话中迭代认知模型</strong>。</p><hr><h3 id="三、系统流程：四维动态平衡的学习架构">三、系统流程：四维动态平衡的学习架构</h3><p>基于上述洞察，我们可以设计一个更具韧性的高效学习系统：</p><ol><li><p><strong>广度与深度的动态平衡</strong><br>初期以“无目的”广泛阅读为主，建立跨学科心智模型；中期聚焦兴趣领域，进行主题式深度学习。</p></li><li><p><strong>输入与输出的螺旋上升</strong><br>每读十本书，至少产出一篇原创文章、一个项目或一次公开分享。输出不仅是检验，更是重构知识的方式。</p></li><li><p><strong>独立与协作的辩证统一</strong><br>保留独处沉思的时间，同时主动连接两类人：一是真诚分享的高认知者，二是敢于挑战你假设的“善意反对者”。</p></li><li><p><strong>情感与理性的协同运作</strong><br>允许自己在学习中感到迷茫、挫败甚至愤怒——这些情绪往往是认知边界的信号。记录它们，而非逃避。</p></li></ol><p>这个系统不追求线性效率，而强调<strong>螺旋式认知进化</strong>：每一次创作都是对阅读的回应，每一次对话都是对自我的超越。</p><hr><h3 id="四、经验启示：在真实世界中检验认知">四、经验启示：在真实世界中检验认知</h3><p>最终，高效学习的价值不在于掌握多少知识，而在于能否在复杂现实中做出明智判断。当你遭遇利益冲突、道德困境或系统性压力时，书本上的道理才真正接受检验。</p><p>此时，那些曾被你视为“无用”的思想历程、那些在创作中摔过的跟头、那些与善良者深夜长谈的顿悟，会悄然汇聚成你的判断力与行动力。</p><p>但也需警惕：并非所有“高认知”都值得追随。有些人用知识包装操控，用逻辑掩饰自私。这时，<strong>善良不是认知的前提，而是筛选的标尺</strong>。果断远离消耗型关系，是保护认知生态的必要成本。</p><hr><h3 id="结语：高效学习，是一场温柔而坚定的自我塑造">结语：高效学习，是一场温柔而坚定的自我塑造</h3><p>真正的高效学习，不在速成，而在扎根；不在技巧，而在姿态。它要求我们既要有“读万卷书”的耐心，也要有“行万里路”的勇气；既要向世界开放，又要守住内心尺度。</p><p>这不是一条轻松的路，但正如您所说——“那个过程远远不止一万小时”。因为真正的成长，从来不是时间的函数，而是<strong>深度参与的副产品</strong>。</p><p>当我们在无用中见真知，在行动中验真理，在交流中生新知，学习便不再是手段，而成了存在本身的方式。</p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
-    </content>
-    <id>https://blog.liewyoung.top/2025/11/09/%E5%85%B3%E4%BA%8E%E5%AD%A6%E4%B9%A0/</id>
-    <link href="https://blog.liewyoung.top/2025/11/09/%E5%85%B3%E4%BA%8E%E5%AD%A6%E4%B9%A0/"/>
-    <published>2025-11-09T12:07:37.000Z</published>
-    <summary>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
-    </summary>
-    <title>关于学习</title>
-    <updated>2026-11-27T10:24:49.919Z</updated>
+    <updated>2026-12-16T13:45:50.066Z</updated>
   </entry>
   <entry>
     <author>
@@ -248,19 +269,20 @@
       <name>Nonnika</name>
     </author>
     <category term="阅读与资源" scheme="https://blog.liewyoung.top/categories/%E9%98%85%E8%AF%BB%E4%B8%8E%E8%B5%84%E6%BA%90/"/>
+    <category term="比较有意思的话" scheme="https://blog.liewyoung.top/tags/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D/"/>
     <category term="读书笔记" scheme="https://blog.liewyoung.top/tags/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/"/>
     <category term="摘录" scheme="https://blog.liewyoung.top/tags/%E6%91%98%E5%BD%95/"/>
     <content>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><ul><li><p>人自己会变，而且他人不可能完全真实客观地说出对你的看法，所有特点都具有两面性。</p></li><li><p>萨特说过：“他人即地狱。”但实际上“自身即地狱”。</p></li><li><p>每个故事都有许多条线索，人们总是避开那些与自己观点不吻合的线索。</p></li><li><p>人类之所以会有突出的社交技巧（以及同样人类独有的社会问题），有一大原因也正出自于此。独自一人的母亲，如果还得拖着孩子，就很难为自己和小孩取得足够的食物。所以，想养孩子，就需要其他家族成员和邻居持续提供协助。要养活一个小孩，得靠全部落共同的努力。</p></li><li><p>变化也常常伴随着失去。无所失则不得变，正因如此，人们常常说着要去改变，却依然驻足原地</p></li><li><p>人生三大问题 职业社会爱</p></li><li><p>兴百姓苦，亡百姓苦。</p></li><li><p>爱人先爱己</p></li><li><p>愉悦对方的同时也不要忘记愉悦自己，因为只有你同时也感到愉悦才能促使自己增加和对方的交流。如果一味讨好和奉承别人反而会受到别人的轻视，你自己也会感到无聊而疏远对方。</p></li><li><p>看一个人的智力是否上乘，只看其脑子里能否同时容纳两种相反的思想而无碍于其处世行事。这个定理强调的是思想可以相反或者有某种混乱之处，但行为方式却一定要一致。</p></li><li><p>某个专业的大学生毕业后能不能找到工作</p></li><li><p>我们自己必须要做能工巧匠，必须对那些主张加以剪裁取舍，将它们整合成自己的决定，这样才能做个有主见的人。</p></li><li><p>“晕轮效应”（halo effect），是指我们通常会先认识到一个人身上所具有的积极或消极方面的特征，然后就把这些特征和这个人的其他一切都联系起来。</p></li><li><p>要抵制信念固着的倾向，只要我们记住，强势批判思维需要我们认识到所有的判断都是临时性的，或者与情境相关</p></li><li><p>意义只能在交流中存在：只对某一个人有意义的话，实际上是没有意义的</p></li><li><p>如果一个人不能直面真实的性，甚至对性抱有负面和羞耻的看法，ta就无法面对真实的自己。这样的人将很容易被他人掌控，因为ta崇尚外部力量，却害怕自身的欲望。所以不能掌控自己的命运。性即主体。</p></li></ul></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><ul><li><p>人自己会变，而且他人不可能完全真实客观地说出对你的看法，所有特点都具有两面性。</p></li><li><p>萨特说过：“他人即地狱。”但实际上“自身即地狱”。</p></li><li><p>每个故事都有许多条线索，人们总是避开那些与自己观点不吻合的线索。</p></li><li><p>人类之所以会有突出的社交技巧（以及同样人类独有的社会问题），有一大原因也正出自于此。独自一人的母亲，如果还得拖着孩子，就很难为自己和小孩取得足够的食物。所以，想养孩子，就需要其他家族成员和邻居持续提供协助。要养活一个小孩，得靠全部落共同的努力。</p></li><li><p>变化也常常伴随着失去。无所失则不得变，正因如此，人们常常说着要去改变，却依然驻足原地</p></li><li><p>人生三大问题 职业社会爱</p></li><li><p>兴百姓苦，亡百姓苦。</p></li><li><p>爱人先爱己</p></li><li><p>愉悦对方的同时也不要忘记愉悦自己，因为只有你同时也感到愉悦才能促使自己增加和对方的交流。如果一味讨好和奉承别人反而会受到别人的轻视，你自己也会感到无聊而疏远对方。</p></li><li><p>看一个人的智力是否上乘，只看其脑子里能否同时容纳两种相反的思想而无碍于其处世行事。这个定理强调的是思想可以相反或者有某种混乱之处，但行为方式却一定要一致。</p></li><li><p>某个专业的大学生毕业后能不能找到工作</p></li><li><p>我们自己必须要做能工巧匠，必须对那些主张加以剪裁取舍，将它们整合成自己的决定，这样才能做个有主见的人。</p></li><li><p>“晕轮效应”（halo effect），是指我们通常会先认识到一个人身上所具有的积极或消极方面的特征，然后就把这些特征和这个人的其他一切都联系起来。</p></li><li><p>要抵制信念固着的倾向，只要我们记住，强势批判思维需要我们认识到所有的判断都是临时性的，或者与情境相关</p></li><li><p>意义只能在交流中存在：只对某一个人有意义的话，实际上是没有意义的</p></li><li><p>如果一个人不能直面真实的性，甚至对性抱有负面和羞耻的看法，ta就无法面对真实的自己。这样的人将很容易被他人掌控，因为ta崇尚外部力量，却害怕自身的欲望。所以不能掌控自己的命运。性即主体。</p></li></ul><hr><p>下一期：<a href="/2026/12/16/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D%EF%BC%88%E4%BA%8C%EF%BC%89/">比较有意思的话（二）</a></p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
     </content>
-    <id>https://blog.liewyoung.top/2025/10/14/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D/</id>
-    <link href="https://blog.liewyoung.top/2025/10/14/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D/"/>
+    <id>https://blog.liewyoung.top/2025/10/14/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D%EF%BC%88%E4%B8%80%EF%BC%89/</id>
+    <link href="https://blog.liewyoung.top/2025/10/14/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D%EF%BC%88%E4%B8%80%EF%BC%89/"/>
     <published>2025-10-14T09:21:32.000Z</published>
     <summary>
       <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
     </summary>
-    <title>比较有意思的话</title>
-    <updated>2026-11-27T10:25:16.545Z</updated>
+    <title>比较有意思的话（一）</title>
+    <updated>2026-12-16T13:55:08.509Z</updated>
   </entry>
   <entry>
     <author>
@@ -280,25 +302,6 @@
     </summary>
     <title>JetpackCompose声明式框架</title>
     <updated>2026-11-27T10:23:56.468Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Nonnika</name>
-    </author>
-    <category term="阅读与资源" scheme="https://blog.liewyoung.top/categories/%E9%98%85%E8%AF%BB%E4%B8%8E%E8%B5%84%E6%BA%90/"/>
-    <category term="读书笔记" scheme="https://blog.liewyoung.top/tags/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/"/>
-    <category term="成长" scheme="https://blog.liewyoung.top/tags/%E6%88%90%E9%95%BF/"/>
-    <content>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><h2 id="海绵的故事">海绵的故事</h2><p>在开始我们的故事之前，先认识一下主角——<strong>海绵（sponge）</strong>。它看似不起眼，却是地球上最古老的多细胞生物之一，化石可追溯到5.5亿年前的寒武纪。科学家在湖北宜昌发现的螺旋网格海绵化石，揭示了它作为原始动物的开端。古希腊人早就知道它，亚里士多德曾在书中记录它的用途，而希腊的KALYMNOS岛更以捕捞海绵闻名。300年前，那里的潜水员抱着15公斤的石头下潜30米，赤手抓取海绵；到19世纪，潜水服的发明让他们潜入70米深处，找到更优质的种类。</p><p>但海绵的故事远不止这些。它曾被误认为是植物，因为它不移动、不捕食，静静地附着在海底。直到1765年，科学家通过研究它的细胞结构，才确认它属于动物。海绵没有华丽的外表，却能通过水流过滤食物，甚至在极端环境下存活亿万年。它的适应力令人惊叹——而这，正是我们今天要探讨的重点。</p><h2 id="潜能的冰山一角">潜能的冰山一角</h2><p>说到适应力，你有没有想过，那些被称作“天才”的人，成功的秘诀是什么？我们常把“天赋”（talent）当作答案。在英语里，“gift”既是天赋也是礼物，仿佛成功是上天赐予少数人的特权。可现实真是这样吗？<br>中国有个神童叫“伤仲永”。一个天赋异禀的孩子，年少成名，却因缺乏后天培养，最终泯然众人。天赋固然重要，但没有坚持和方法，它不过是一块未雕的石头。而普通人呢？我们发挥的能力，往往只是自身潜能的冰山一角。</p><p>海绵就是个活生生的例子。它没有腿脚，却能在海底扎根；没有猎食的本领，却能靠水流生存。这种“低调的强大”，不正是潜能的体现吗？天才的成功，靠的不仅是天赋，更是一种超乎常人的坚持——像海绵一样，面对恶劣环境不屈服。而我们普通人，之所以觉得自己“平凡”，或许只是因为还没挖掘出那隐藏的部分。</p><h3 id="持续：潜能的钥匙">持续：潜能的钥匙</h3><p>如果问大部分人为什么没能成功，答案往往是“我不够专注”。于是有人拼命练专注力，甚至科学研究也说“专注可以习得”。可结果呢？有些人苦练几年，成绩上去了，却过不了多久又回到原点，竹篮打水一场空。</p><p>问题出在哪？不是不够努力，而是忽略了专注背后的东西——<strong>内驱力</strong>（internal drive）。王阳明说“心即理”，意思是真正的天理来自内心。海绵能在亿万年里存活，不是因为它“专注”过滤水流，而是因为它有种与生俱来的生存本能。天才也是如此：爱迪生试了上千种材料才发明灯泡，靠的不是天赋，是不服输的驱动力。</p><p>现代社会太浮躁，纸醉金迷、唯利是图，让人容易迷失本心。我们羡慕天才，却忘了他们的成功不是天上掉下来的，而是从潜能里一点点挖出来的。接下来，我们会聊聊如何找到属于你的那股力量。</p><h3 id="抵抗力：进步的前提">抵抗力：进步的前提</h3><p>不论学习什么，这些东西都不是一蹴而就的，我们免不了失败，免不了笨手笨脚的阶段。就像我们学习骑自行车，我们终究是从一次次摔倒后学会的而不是在逃避中得到的。从这件小事我们就可以知道，我们应该敢于面对失败。从阿里巴巴的马云到全球巨富马斯克，无不是在失败中进步，但可悲的是我们大部分人都缺失了这样的一种能力——<strong>抵抗力</strong>，所谓抵抗力简而言之就是面对挫折、他人言语的忍受程度。我们处在一个原子化的社会也是物质的社会，我们人与人的关系再也不像乡土文明那样紧密，“社恐”似乎成为了大部分人的标签，当你对一些“社恐重度患者”说要求他们尝试一些舞蹈、说唱。他们总会以“我社恐”为借口来推脱，这就是缺乏抵抗力的表现，羞于面对挫折。但这还是相对好的一类人，更严重的人是<strong>完全忽视挫折</strong>他们不愿从痛苦的回忆中学习，这使得这些人逐渐落后于时代，停滞不前。似乎抵抗力是一个很重要的东西，那如何增强呢？请跟随我一同探索。</p><p><em><strong>原则之法其一</strong></em>：抛弃完美主义<br>完美主义的特征：总想全盘兼顾，眼里容不下瑕疵。完美主义的本质是想要创造心中的乌托邦，但现实是不完美的，再光滑的球也有凹槽，再平整的平面也有凸起，人无完人，完美主义者的特性必定使他们陷入“完美黑洞”。哈佛研究显示，完美主义者拖延症发病率高40%这就是“完美黑洞”的影响。<br><em><strong>原则之法其二</strong></em>：无赖心理<br>说起无赖，大家总是一种厌恶的表情，毕竟谁也不想当无赖。但是无赖有一种心态特别适合我们学习，那就是<strong>无所谓心理</strong>，什么意思呢？就是对凡事都以一种“我与万物共舞”的心态，这里当然不是让你轻视所有事件，而是让你选择性的对自己的错误报以这样的心态去面对，这样就可以以更为平和的心态去从错误中学习。</p><p>最后我想说：<strong>适度的挫折依赖反而会使我们取得更大的进步</strong>。</p><h3 id="鹰架：激发内心的激荡">鹰架：激发内心的激荡</h3><p>这个部分我不想写了。</p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
-    </content>
-    <id>https://blog.liewyoung.top/2025/08/14/%E8%AF%BB%E3%80%8A%E9%9A%90%E8%97%8F%E7%9A%84%E6%BD%9C%E8%83%BD%E3%80%8B%E6%88%91%E5%BE%97%E5%88%B0%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%9F/</id>
-    <link href="https://blog.liewyoung.top/2025/08/14/%E8%AF%BB%E3%80%8A%E9%9A%90%E8%97%8F%E7%9A%84%E6%BD%9C%E8%83%BD%E3%80%8B%E6%88%91%E5%BE%97%E5%88%B0%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%9F/"/>
-    <published>2025-08-14T12:00:33.000Z</published>
-    <summary>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
-    </summary>
-    <title>读《隐藏的潜能》我得到了什么？</title>
-    <updated>2026-11-27T10:25:15.601Z</updated>
   </entry>
   <entry>
     <author>
@@ -327,16 +330,16 @@
     <category term="资源整理" scheme="https://blog.liewyoung.top/tags/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86/"/>
     <category term="工具" scheme="https://blog.liewyoung.top/tags/%E5%B7%A5%E5%85%B7/"/>
     <content>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><blockquote><p>破山中贼易，破心中贼难。<br>- 王阳明</p></blockquote><h2 id="前情提要">前情提要</h2><p>本次更新主抓<strong>可用性、及时性、高效性</strong>，致力于提升大学生生活质量，将学生从枯燥无味的重复且无意义的劳作中解放出来，使得我们真正实现学习价值。同时结合大部分学生对电脑的掌握情况，补足一些常用软件。</p><blockquote><p><strong>日常多嘴</strong><br>OOP也就是面向对象是一种思想，请不要把它和编程语言绑定OK吧，下学期学JAVA可别就会用JAVA写个类的继承就说自己面向对象了。</p></blockquote><blockquote><p><strong>一个线程要么被分离（detach），让系统自动回收资源；要么被连接（join），由主线程手动等待并回收资源。两者必须选其一，否则可能导致资源泄漏或未定义行为。</strong></p></blockquote><h3 id="上期补全">上期补全</h3><p><strong>计算机教育课程系列</strong><br><a href="https://missing-semester-cn.github.io/">计算机教育中缺失的一课 · the missing semester of your cs education</a><br>As we all know, 高校本科阶段一般是教不了你什么真东西的。但是这些基础很重要：</p><ol><li><strong>数据结构</strong></li><li><strong>计算机组成原理</strong></li><li><strong>操作系统</strong></li><li><strong>计算机网络</strong></li></ol><h2 id="正文">正文</h2><h3 id="优质生活">优质生活</h3><p>🎢 <strong>工具学习类型的网站</strong>：<a href="https://liaoxuefeng.com/">首页 - 廖雪峰的官方网站</a><br>As you can see! 一个类似编程扫盲的网站</p><p>🧐 <strong>OCS网课助手</strong>：<a href="https://docs.ocsjs.com/">OCS网课助手</a><br>你是否厌倦了枯燥且无聊的网课，面对100+的测试题你是否束手无策，没关系！现在你可以借助网课助手实现刷题刷课自由！！！<em><strong>Revolution</strong></em>！</p><p>💻 <strong>Optimizer</strong>：卓越的Win11优化工具（这里F ** K Windows）<a href="https://github.com/hellzerg/optimizer/releases">Releases · hellzerg/optimizer</a></p><p>🚀 <strong>Nanazip</strong>：快抛弃你那丑陋的<strong>WinRAR</strong>和像乌龟一样的自带解压缩吧 <a href="https://apps.microsoft.com/detail/9N8G7TSCL18R?hl=neutral&amp;gl=CN&amp;ocid=pdpshare">Nanazip</a><br>实际上我还是推荐有能力的去用7zip</p><p>🙌 <strong>Vmware</strong>：免费好用的虚拟机软件，你用来干啥我不管，你不会下载请看 <a href="https://blog.csdn.net/air__j/article/details/142798842">VMware Workstation Pro 17官网下载安装教程_vmware17pro下载-CSDN博客</a></p><blockquote><p>再多嘴一次，你用Linux的话，为什么不用WSL呢？</p></blockquote><h3 id="Github选集">Github选集</h3><p>入门日报：<a href="https://github.com/521xueweihan/HelloGitHub">521xueweihan/HelloGitHub: :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.</a></p><p>制作自己的编程语言：<a href="https://www.buildyourownlisp.com/chapter2_installation">Make your own</a></p><blockquote><p>我多嘴一句，如果你连Makefile都不会写，gcc是什么都不知道，动态库和静态库都不知道基本区别（不需要你知道太深）你还是好好练练吧。</p></blockquote><p>Coding-interview-university：<a href="https://github.com/jwasham/coding-interview-university">jwasham/coding-interview-university: A complete computer science study plan to become a software engineer.</a></p><h3 id="卓越交流">卓越交流</h3><p><strong>V2EX</strong>：程序员的社区，纯净交流 <a href="https://us.v2ex.com/help">V2EX › 站点帮助首页</a> 请使用魔法访问</p><h3 id="AI小事记">AI小事记</h3><blockquote><p>确实是没活了😶‍🌫️</p></blockquote><p>字节跳动旗下AI IDE（基于VScode）正式支持MCP功能。</p><p><strong>AI工具集合</strong>：<a href="https://ai-bot.cn/">AI工具集官网 | 1000+ AI工具集合，国内外AI工具集导航大全</a></p><p><strong>看什么呢？学完了吗你！</strong> 😂</p><blockquote><p>Win comes all day （赢麻了）</p></blockquote></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><blockquote><p>破山中贼易，破心中贼难。<br>- 王阳明</p></blockquote><h2 id="前情提要">前情提要</h2><p>本次更新主抓<strong>可用性、及时性、高效性</strong>，致力于提升大学生生活质量，将学生从枯燥无味的重复且无意义的劳作中解放出来，使得我们真正实现学习价值。同时结合大部分学生对电脑的掌握情况，补足一些常用软件。</p><blockquote><p><strong>日常多嘴</strong><br>OOP也就是面向对象是一种思想，请不要把它和编程语言绑定OK吧，下学期学JAVA可别就会用JAVA写个类的继承就说自己面向对象了。</p></blockquote><blockquote><p><strong>一个线程要么被分离（detach），让系统自动回收资源；要么被连接（join），由主线程手动等待并回收资源。两者必须选其一，否则可能导致资源泄漏或未定义行为。</strong></p></blockquote><h3 id="上期补全">上期补全</h3><p><strong>计算机教育课程系列</strong><br><a href="https://missing-semester-cn.github.io/">计算机教育中缺失的一课 · the missing semester of your cs education</a><br>As we all know, 高校本科阶段一般是教不了你什么真东西的。但是这些基础很重要：</p><ol><li><strong>数据结构</strong></li><li><strong>计算机组成原理</strong></li><li><strong>操作系统</strong></li><li><strong>计算机网络</strong></li></ol><h2 id="正文">正文</h2><h3 id="优质生活">优质生活</h3><p>🎢 <strong>工具学习类型的网站</strong>：<a href="https://liaoxuefeng.com/">首页 - 廖雪峰的官方网站</a><br>As you can see! 一个类似编程扫盲的网站</p><p>🧐 <strong>OCS网课助手</strong>：<a href="https://docs.ocsjs.com/">OCS网课助手</a><br>你是否厌倦了枯燥且无聊的网课，面对100+的测试题你是否束手无策，没关系！现在你可以借助网课助手实现刷题刷课自由！！！<em><strong>Revolution</strong></em>！</p><p>💻 <strong>Optimizer</strong>：卓越的Win11优化工具（这里F ** K Windows）<a href="https://github.com/hellzerg/optimizer/releases">Releases · hellzerg/optimizer</a></p><p>🚀 <strong>Nanazip</strong>：快抛弃你那丑陋的<strong>WinRAR</strong>和像乌龟一样的自带解压缩吧 <a href="https://apps.microsoft.com/detail/9N8G7TSCL18R?hl=neutral&amp;gl=CN&amp;ocid=pdpshare">Nanazip</a><br>实际上我还是推荐有能力的去用7zip</p><p>🙌 <strong>Vmware</strong>：免费好用的虚拟机软件，你用来干啥我不管，你不会下载请看 <a href="https://blog.csdn.net/air__j/article/details/142798842">VMware Workstation Pro 17官网下载安装教程_vmware17pro下载-CSDN博客</a></p><blockquote><p>再多嘴一次，你用Linux的话，为什么不用WSL呢？</p></blockquote><h3 id="Github选集">Github选集</h3><p>入门日报：<a href="https://github.com/521xueweihan/HelloGitHub">521xueweihan/HelloGitHub: :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.</a></p><p>制作自己的编程语言：<a href="https://www.buildyourownlisp.com/chapter2_installation">Make your own</a></p><blockquote><p>我多嘴一句，如果你连Makefile都不会写，gcc是什么都不知道，动态库和静态库都不知道基本区别（不需要你知道太深）你还是好好练练吧。</p></blockquote><p>Coding-interview-university：<a href="https://github.com/jwasham/coding-interview-university">jwasham/coding-interview-university: A complete computer science study plan to become a software engineer.</a></p><h3 id="卓越交流">卓越交流</h3><p><strong>V2EX</strong>：程序员的社区，纯净交流 <a href="https://us.v2ex.com/help">V2EX › 站点帮助首页</a> 请使用魔法访问</p><h3 id="AI小事记">AI小事记</h3><blockquote><p>确实是没活了😶‍🌫️</p></blockquote><p>字节跳动旗下AI IDE（基于VScode）正式支持MCP功能。</p><p><strong>AI工具集合</strong>：<a href="https://ai-bot.cn/">AI工具集官网 | 1000+ AI工具集合，国内外AI工具集导航大全</a></p><p><strong>看什么呢？学完了吗你！</strong> 😂</p><blockquote><p>Win comes all day （赢麻了）</p></blockquote><hr><p>上一期：<a href="/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86%EF%BC%88%E4%B8%80%EF%BC%89/">资源整理（一）</a></p><p>下一期：<a href="/2026/12/16/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86%EF%BC%88%E4%B8%89%EF%BC%89/">资源整理（三）</a></p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
     </content>
-    <id>https://blog.liewyoung.top/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86-2/</id>
-    <link href="https://blog.liewyoung.top/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86-2/"/>
+    <id>https://blog.liewyoung.top/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86%EF%BC%88%E4%BA%8C%EF%BC%89/</id>
+    <link href="https://blog.liewyoung.top/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86%EF%BC%88%E4%BA%8C%EF%BC%89/"/>
     <published>2025-08-10T15:53:38.000Z</published>
     <summary>
       <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
     </summary>
-    <title>资源整理_2</title>
-    <updated>2026-11-27T10:25:19.394Z</updated>
+    <title>资源整理（二）</title>
+    <updated>2026-12-16T14:12:22.983Z</updated>
   </entry>
   <entry>
     <author>
@@ -365,16 +368,16 @@
     <category term="资源整理" scheme="https://blog.liewyoung.top/tags/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86/"/>
     <category term="工具" scheme="https://blog.liewyoung.top/tags/%E5%B7%A5%E5%85%B7/"/>
     <content>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><h2 id="编程相关">编程相关</h2><p>🤷‍♂️ OI Wiki：<a href="https://oi-wiki.org/">OI Wiki - OI Wiki</a><br><strong>介绍</strong>：一个ACM算法比赛爱好者的集合网站</p><p>🚀 菜鸟教程：<a href="https://www.runoob.com/">菜鸟教程 - 学的不仅是技术，更是梦想！</a><br><strong>介绍</strong>：一个编程学习网站</p><h2 id="万恶PPT">万恶PPT</h2><p>🫡 第一PPT：<a href="https://www.1ppt.com/">PPT模板_PPT模版免费下载_免费PPT模板下载 -【第一PPT】</a><br><strong>介绍</strong>：这个网站或许不够出彩但一定好用</p><p>👍 优品PPT：<a href="https://www.ypppt.com/sucai/renwu/">PPT人物素材_PPT人物插图_PPT人物图片 - 优品PPT</a><br><strong>介绍</strong>：经过我检验的PPT素材获取平台</p><p>🐉 字体天下：<a href="https://www.fonts.net.cn/">字体天下-提供各类字体的免费下载和在线预览服务</a><br><strong>介绍</strong>：免费字体下载，装饰你的PPT</p><h2 id="AI工具">AI工具</h2><blockquote><p>这是我最喜欢的部分，哈哈。</p></blockquote><p>🚀 KIMI：<a href="https://kimi.moonshot.cn/">Kimi - 会推理解析，能深度思考的AI助手</a><br><strong>介绍</strong>：推荐的原因很简单，谁让他可以一键生成PPT呢</p><p>💻 Trae：<a href="https://www.trae.com.cn/download">Trae - AI 原生 IDE</a><br><strong>介绍</strong>：基于AI构建的IDE，不过基础不牢可不要依赖</p><p>🚀 百度文心一言：<a href="https://yiyan.baidu.com/">文心一言</a><br><strong>介绍</strong>：说到百度大家可能好感骤减，但不得不说自从文心一言完全免费之后百度是真香啊，毕竟国内唯一一个有代码执行器的AI</p><h2 id="社区类">社区类</h2><p>💻 Linux Do：<a href="https://linux.do/">LINUX DO - 新的理想型社区</a><br><strong>介绍</strong>：伟大理想主义者的联盟，在这里只有温和的技术交流没有抖音中的阴阳怪气</p><h2 id="工具类">工具类</h2><p>🎵 音乐搜索：<a href="http://www.xmsj.org/">音乐搜索器 - 多站合一音乐搜索,音乐在线试听</a><br><strong>介绍</strong>：作为一名资深本地音乐玩家，没有什么比找音乐资源更困难了</p><p>🌍 FreeMind：<a href="https://apps.microsoft.com/detail/9NJ0R2C43F8D?hl=neutral&amp;gl=CN&amp;ocid=pdpshare">FreeMind-Make your mind free</a><br><strong>介绍</strong>：开源免费的思维导图软件就是有点丑</p><p>🔍 Obsidian：<a href="https://obsidian.md/">Obsidian - Sharpen your thinking</a><br><strong>介绍</strong>：强大的双链接MarkDown笔记软件，唯一缺点就是云同步不过我就一台电脑要什么自行车</p><p>➕ GeoGebra：<a href="https://www.geogebra.org/?lang=zh-CN">GeoGebra - the world’s favorite, free math tools used by over 100 million students and teachers</a><br><strong>介绍</strong>：免费强大、风靡全球的数学工具</p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><h2 id="编程相关">编程相关</h2><p>🤷‍♂️ OI Wiki：<a href="https://oi-wiki.org/">OI Wiki - OI Wiki</a><br><strong>介绍</strong>：一个ACM算法比赛爱好者的集合网站</p><p>🚀 菜鸟教程：<a href="https://www.runoob.com/">菜鸟教程 - 学的不仅是技术，更是梦想！</a><br><strong>介绍</strong>：一个编程学习网站</p><h2 id="万恶PPT">万恶PPT</h2><p>🫡 第一PPT：<a href="https://www.1ppt.com/">PPT模板_PPT模版免费下载_免费PPT模板下载 -【第一PPT】</a><br><strong>介绍</strong>：这个网站或许不够出彩但一定好用</p><p>👍 优品PPT：<a href="https://www.ypppt.com/sucai/renwu/">PPT人物素材_PPT人物插图_PPT人物图片 - 优品PPT</a><br><strong>介绍</strong>：经过我检验的PPT素材获取平台</p><p>🐉 字体天下：<a href="https://www.fonts.net.cn/">字体天下-提供各类字体的免费下载和在线预览服务</a><br><strong>介绍</strong>：免费字体下载，装饰你的PPT</p><h2 id="AI工具">AI工具</h2><blockquote><p>这是我最喜欢的部分，哈哈。</p></blockquote><p>🚀 KIMI：<a href="https://kimi.moonshot.cn/">Kimi - 会推理解析，能深度思考的AI助手</a><br><strong>介绍</strong>：推荐的原因很简单，谁让他可以一键生成PPT呢</p><p>💻 Trae：<a href="https://www.trae.com.cn/download">Trae - AI 原生 IDE</a><br><strong>介绍</strong>：基于AI构建的IDE，不过基础不牢可不要依赖</p><p>🚀 百度文心一言：<a href="https://yiyan.baidu.com/">文心一言</a><br><strong>介绍</strong>：说到百度大家可能好感骤减，但不得不说自从文心一言完全免费之后百度是真香啊，毕竟国内唯一一个有代码执行器的AI</p><h2 id="社区类">社区类</h2><p>💻 Linux Do：<a href="https://linux.do/">LINUX DO - 新的理想型社区</a><br><strong>介绍</strong>：伟大理想主义者的联盟，在这里只有温和的技术交流没有抖音中的阴阳怪气</p><h2 id="工具类">工具类</h2><p>🎵 音乐搜索：<a href="http://www.xmsj.org/">音乐搜索器 - 多站合一音乐搜索,音乐在线试听</a><br><strong>介绍</strong>：作为一名资深本地音乐玩家，没有什么比找音乐资源更困难了</p><p>🌍 FreeMind：<a href="https://apps.microsoft.com/detail/9NJ0R2C43F8D?hl=neutral&amp;gl=CN&amp;ocid=pdpshare">FreeMind-Make your mind free</a><br><strong>介绍</strong>：开源免费的思维导图软件就是有点丑</p><p>🔍 Obsidian：<a href="https://obsidian.md/">Obsidian - Sharpen your thinking</a><br><strong>介绍</strong>：强大的双链接MarkDown笔记软件，唯一缺点就是云同步不过我就一台电脑要什么自行车</p><p>➕ GeoGebra：<a href="https://www.geogebra.org/?lang=zh-CN">GeoGebra - the world’s favorite, free math tools used by over 100 million students and teachers</a><br><strong>介绍</strong>：免费强大、风靡全球的数学工具</p><hr><p>下一期：<a href="/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86%EF%BC%88%E4%BA%8C%EF%BC%89/">资源整理（二）</a></p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
     </content>
-    <id>https://blog.liewyoung.top/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86/</id>
-    <link href="https://blog.liewyoung.top/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86/"/>
+    <id>https://blog.liewyoung.top/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86%EF%BC%88%E4%B8%80%EF%BC%89/</id>
+    <link href="https://blog.liewyoung.top/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86%EF%BC%88%E4%B8%80%EF%BC%89/"/>
     <published>2025-08-10T15:05:17.000Z</published>
     <summary>
       <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
     </summary>
-    <title>资源整理</title>
-    <updated>2026-11-27T10:25:17.831Z</updated>
+    <title>资源整理（一）</title>
+    <updated>2026-12-16T14:07:46.072Z</updated>
   </entry>
   <entry>
     <author>

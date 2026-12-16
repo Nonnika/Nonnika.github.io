@@ -156,7 +156,8 @@
   }
 
   .rail-brand {
-    display: inline-block;
+    display: inline-flex;
+    align-items: baseline;
     font-size: 1.125rem;
     font-weight: 700;
     letter-spacing: -0.025em;
@@ -170,6 +171,7 @@
   }
 
   .rail-motto,
+  .rail-series,
   .rail-toc,
   .search-label,
   .search-shortcut {
@@ -324,7 +326,7 @@
       align-self: start;
       max-block-size: calc(100dvh - 88px);
       overflow-y: auto;
-      scrollbar-width: thin;
+      scrollbar-width: none;
       flex-direction: column;
       align-items: stretch;
       gap: 0;
@@ -335,16 +337,64 @@
       border-block-end: 0;
     }
 
+    .site-rail::-webkit-scrollbar {
+      display: none;
+    }
+
     .rail-identity {
       margin-inline-end: 0;
     }
 
+    .rail-brand {
+      display: inline-flex;
+      align-items: stretch;
+      gap: 6px;
+      letter-spacing: normal;
+      line-height: 1;
+    }
+
+    .rail-brand-initial {
+      font-size: 3.5rem;
+      font-weight: 800;
+      line-height: 0.8;
+      letter-spacing: -0.06em;
+    }
+
+    .rail-brand-stack {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding-block: 1px 2px;
+    }
+
+    .rail-brand-rest {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      line-height: 1.1;
+      text-transform: uppercase;
+    }
+
     .rail-motto {
-      display: block;
-      margin-block-start: 8px;
-      font-size: var(--text-sm);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 0.6875rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
       color: var(--ink-muted);
-      line-height: 1.55;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .rail-motto::before {
+      content: "";
+      inline-size: 10px;
+      block-size: 1px;
+      background-color: var(--border-strong);
+      flex-shrink: 0;
     }
 
     .site-rail.is-desktop .menu-button {
@@ -425,6 +475,53 @@
       margin-inline-start: 4px;
     }
 
+    .rail-series {
+      display: block;
+      margin-block-start: 28px;
+      padding-block-start: 20px;
+      border-block-start: 1px solid var(--border);
+    }
+
+    .rail-series-title {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink);
+      margin-block-end: 10px;
+    }
+
+    .rail-series-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      font-size: var(--text-sm);
+      line-height: 1.5;
+    }
+
+    .rail-series-list a {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink-muted);
+      transition: color var(--duration-fast) var(--ease-out);
+    }
+
+    .rail-series-list a:hover {
+      color: var(--ink);
+    }
+
+    .rail-series-list a[aria-current="page"] {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .rail-series-list a[aria-current="page"]::before {
+      content: "";
+      inline-size: 12px;
+      block-size: 1px;
+      background-color: var(--ink);
+      flex-shrink: 0;
+    }
+
     .rail-toc {
       display: block;
       margin-block-start: 28px;
@@ -498,6 +595,13 @@
     line-height: 1.18;
     letter-spacing: -0.025em;
     color: var(--ink);
+  }
+
+  .canvas-desc {
+    flex-basis: 100%;
+    font-size: var(--text-body);
+    color: var(--ink-muted);
+    line-height: 1.7;
   }
 
   .cat-filter {
