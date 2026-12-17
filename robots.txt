@@ -1,7 +1,9 @@
 User-agent: *
 Allow: /
-Disallow: /js/
-Disallow: /css/
-Disallow: /fonts/
 
-Sitemap: https://blog.liewyoung.top/sitemap.xml
+# 搜索引擎需要抓取 CSS/JS 才能正确渲染页面，此处不再屏蔽 /css/、/js/、/fonts/
+# 仅屏蔽站内搜索索引与草稿等非页面资源
+Disallow: /search.xml
+Disallow: /search.json
+
+Sitemap: https://blog.alphazero.top/sitemap.xml
