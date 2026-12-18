@@ -416,7 +416,7 @@
   .site-canvas {
     flex: 1 0 auto;
     width: 100%;
-    max-width: 680px;
+    max-width: 698px;
     margin-inline: auto;
     padding: 32px var(--gutter) 56px;
   }
@@ -428,45 +428,35 @@
   /* ── Quiet Colophon ── */
   .site-colophon {
     width: 100%;
-    max-width: 680px;
+    max-width: 698px;
     margin-inline: auto;
     padding: 20px var(--gutter) 32px;
     border-block-start: 1px solid var(--border);
-    font-size: var(--text-sm);
-    color: var(--ink-muted);
   }
 
-  .colophon-links {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 6px 10px;
+  .colophon-logo {
+    display: inline-block;
+    transition: opacity var(--duration-fast) var(--ease-out);
   }
 
-  .colophon-links a,
-  .colophon-copy a {
-    transition: color var(--duration-fast) var(--ease-out);
+  .colophon-logo:hover {
+    opacity: 0.7;
   }
 
-  .colophon-links a:hover,
-  .colophon-copy a:hover {
-    color: var(--ink);
-  }
-
-  .colophon-copy {
-    margin-block-start: 6px;
+  .colophon-logo img {
+    display: block;
+    width: min(189px, 100%);
+    height: auto;
   }
 
   /* ── Desktop Split-Rail Monograph (>= 900px) ── */
   @media (min-width: 900px) {
     .site-shell {
       display: grid;
-      grid-template-columns: 220px minmax(0, 680px);
-      grid-template-rows: 1fr auto;
-      grid-template-areas:
-        "rail canvas"
-        "foot canvas";
-      column-gap: clamp(48px, 6vw, 88px);
+      grid-template-columns: 220px minmax(0, 698px);
+      grid-template-rows: 1fr;
+      grid-template-areas: "rail canvas";
+      column-gap: 25px;
       justify-content: center;
       padding-inline: clamp(24px, 4vw, 48px);
     }
@@ -719,17 +709,27 @@
 
     .site-canvas {
       grid-area: canvas;
-      max-width: 680px;
+      max-width: 698px;
       margin-inline: 0;
       padding: clamp(48px, 8vh, 88px) 0 88px;
     }
 
     .site-colophon {
-      grid-area: foot;
-      align-self: end;
+      position: fixed;
+      z-index: 10;
+      inset-inline-start: calc((100vw - min(100vw, 1040px)) / 2 + clamp(24px, 4vw, 48px) - 10px);
+      inset-block-end: clamp(32px, 9vh, 96px);
+      width: auto;
       max-width: none;
-      margin-inline: 0;
-      padding: 18px 0 clamp(32px, 5vh, 48px);
+      margin: 0;
+      padding: 0;
+      border-block-start: 0;
+      pointer-events: none;
+    }
+
+    .colophon-logo {
+      pointer-events: auto;
+      margin-inline-start: 0;
     }
   }
 
@@ -983,6 +983,25 @@
   /* ── About Page ── */
   .page-article .canvas-head {
     margin-block-end: 32px;
+  }
+
+  .post-md:has(.about-display) {
+    max-width: none;
+  }
+
+  .post-md .about-display {
+    inline-size: 679px;
+    max-inline-size: 100%;
+    margin: 0;
+    padding-block-start: 73px;
+  }
+
+  .post-md .about-display img {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+    margin: 0;
+    border: 0;
   }
 
   .post-md .about-sheet h2 {
