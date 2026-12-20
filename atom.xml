@@ -12,7 +12,47 @@
     <![CDATA[Trick & Trait]]>
   </subtitle>
   <title>Kian</title>
-  <updated>2026-12-17T12:19:12.352Z</updated>
+  <updated>2026-12-20T14:08:17.376Z</updated>
+  <entry>
+    <author>
+      <name>Nonnika</name>
+    </author>
+    <category term="思考随笔" scheme="https://blog.alphazero.top/categories/%E6%80%9D%E8%80%83%E9%9A%8F%E7%AC%94/"/>
+    <category term="思考" scheme="https://blog.alphazero.top/tags/%E6%80%9D%E8%80%83/"/>
+    <category term="读书笔记" scheme="https://blog.alphazero.top/tags/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/"/>
+    <category term="信息" scheme="https://blog.alphazero.top/tags/%E4%BF%A1%E6%81%AF/"/>
+    <content>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><blockquote><p>然而信息复杂多变，持续收集和分析信息需要投入大量的资源，代价不小。所以有信息优势的一方，或者说能以更低代价获取信息的一方，自然有决策优势。</p><p>——《置身事内》</p></blockquote><p>组织是怎么设计的？为什么要这样设计，事权如何划分？这些问题看似是多个问题其背后都有一个终极问题：<strong>信息怎样获取？怎样才能获得真实的信息？怎样减少信息成本？</strong></p><p>想到明朝朱元璋，除了乞丐出身外，最令人胆寒的就是<strong>锦衣卫</strong>这一全国性的间谍机构。那为什么要建立锦衣卫呢？归根结底就是建立一条真实可靠的信息获取通道。不论是“杨宪案”还是“胡惟庸案”，最大的问题就是皇帝的信息获取闭塞，所谓“山高皇帝远”就是这个道理。当然这里讲这个并不是为了讲信息的重要性，而是来显示信息在决策方面的重要性，以及其是如何影响组织结构设计的。</p><p>但是光有信息的传递机构远远不够，如果下人骗了你呢？如果他们获取的信息也不正确呢？这就引出了两种解决方案：</p><ul><li>信息向上集中：<ul><li>所有信息都由领导层处理和决策</li><li>下层只负责传递和行动</li></ul></li><li>下层优先机制：<ul><li>从心理学我们可以很容易知道，信息在传播中失真是不可避免的</li><li>没有人比下层更懂实际情况</li></ul></li></ul><p>这也会导致两个问题，首先我们还是看明朝的向上集中机制，锦衣卫的 KPI 就是抓贪官，他们自然希望能够获取更多贪官的信息，虚报在所难免。明朝就建立东厂来检验信息的真实性，那东厂谁来检验？这就导致明朝后期疯狂套娃式管理。同时大量的信息都交给皇帝一人处理，自然力不从心。再看下层有优先处理机制，比如 A 和 B 因为某某的占地问题产生了纠纷，这个问题自然应该交给对应的街道办事处解决，而不是交给市长解决。</p><p>但是下层可能欺下瞒上，这就引出另一个问题：谁监督？一般来说，下级对上级负责，受上级监督。但仅仅是垂直领域的监督往往不能解决问题，因为上级可能也因为下级的不负责或者腐败行为受益，所以仅仅是依靠一个系统内部的监督是不切实际的。</p><p>解决这个问题的一大方法就是结合以上两个信息的获取方式，采用多体系的信息获取方法，一方面可以横向的设立纪律检查委员会，另一方面结合上级对下级的约束能力。使得上层信息的获取尽可能准确，同时引入了外部无关利益的监管人员。如果各种中央巡视组，各级纪律监督委员会，都是为了尽可能提高上层获取信息的准确性。</p><p>然而，从严治国，并不代表着可以无限度的监督，不允许犯错和不监督可以说完全等价，如果错误不存在，那么尝试就不存在，如果尝试不存在，那么进步就不存在。扼杀犯错就是扼杀创新。寻找监督和下层主动性的平衡点，是监察体系的永恒话题。</p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
+    </content>
+    <id>https://blog.alphazero.top/2026/12/20/%E4%BF%A1%E6%81%AF%E7%9A%84%E5%A4%8D%E6%9D%82%E6%80%A7/</id>
+    <link href="https://blog.alphazero.top/2026/12/20/%E4%BF%A1%E6%81%AF%E7%9A%84%E5%A4%8D%E6%9D%82%E6%80%A7/"/>
+    <published>2026-12-20T14:07:28.000Z</published>
+    <summary>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
+    </summary>
+    <title>信息的复杂性</title>
+    <updated>2026-12-20T14:08:17.376Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Nonnika</name>
+    </author>
+    <category term="思考随笔" scheme="https://blog.alphazero.top/categories/%E6%80%9D%E8%80%83%E9%9A%8F%E7%AC%94/"/>
+    <category term="思考" scheme="https://blog.alphazero.top/tags/%E6%80%9D%E8%80%83/"/>
+    <category term="读书笔记" scheme="https://blog.alphazero.top/tags/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/"/>
+    <category term="激励相容" scheme="https://blog.alphazero.top/tags/%E6%BF%80%E5%8A%B1%E7%9B%B8%E5%AE%B9/"/>
+    <content>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><blockquote><p>如果一方想做的事情，另一方有意愿也有能力做好，就叫激励相容</p><p>——《置身事内》</p></blockquote><p>如何理解这个词？我们来讲一个故事：</p><blockquote><p>这个故事只有两个人 A 和 B，A 和 B 都是 C 公司的两个负责生产的经理，A 负责的商品利润高于 B 的利润，公司的绩效考核也是依照每个部门的实际获得的利润来评价的。</p><p>有一天 A 的产品需求暴增，A 的产线不足以承载这么多需求，A 想要去 B 商量，将 B 的一部分产线划归给 A 但是如果这样做 B 的产量就会下降，自然 B 的利润也会降低，那么这两个人就做不到<strong>激励相容</strong>。因为虽然公司的利润是提高了，但是 B 的绩效降低了，如果这样的话 B 肯定是不同意的。这个时候公司的领导 D （D同时领导 A 和 B），D 说 “ 这样吧，A 你可以去用 B 的产线，但是你不仅要补足 B 的缺失的那一部分利润还要提供你利润的 5% 给 B”。这样问题就解决了，因为 A 没有亏损，利润依旧增加的，但是 B 也没有亏损自然愿意减少自己的产线。</p></blockquote><p>这个故事体现了三个问题：</p><ol><li>激励相容，需要二者具有<strong>利益对齐</strong>，大家都认为可以做。</li><li>激励相容需要有一个清晰的价值核算边界。</li><li>如果出现了多个系统不协调的问题如：A 的行为会损害 B 的利益就需要有一个共同的上级来进行协调，甚至是系统重组。</li></ol><p>说到激励相容，那什么时候会出现激励不相容呢？出现了<strong>负外部性</strong>往往是最常见的因素，什么是<strong>外部性</strong>？简单来说：一个系统内产生的决策或者行动其影响效果可能不限于本系统，如一个上游省份为了发展经济忽略了环境保护，那么下游重视环境保护的省份其环境质量也可能会降低。这就是<strong>负外部性</strong>即系统的行为对系统外部产生了负面影响。</p><p>反之，我们可以用河南省的小浪底水库来作为一个正面案例，小浪底水库不仅缓解了黄河河水泥沙堆积形成地上河的问题，还通过冲刷的方式为山东省等下游地区带来了丰厚的泥沙，增加可用的土地面积。这时候有人就要说了：河南省在这里不就亏了吗？山东省获得了大量泥沙土地，但是河南却要为黄河的隐患负责，同时又要肩负水库的维护。这就是我们刚刚故事中的ABD问题。不过和那个不同的是，AB的成本收益不匹配，A肯定是希望B能给A的设施建设投钱的。提出这个问题的人很聪明，不过这不是一个问题，因为我们有国家的宏观调控能力，也就是上文的D，这个水库也是国家来拍板。</p><p>此时，我们引出解决激励不相容的几个方法：<br>1. 设计边界明确的价值评价体系：<br>让下级的利益有一个明确的参考体系。</p><ol start="2"><li><p>尽可能建立“单上级模式”：<br>也就是说，一个部门只有一个上级。比如设计部的上级传达要求，下级不需要去考虑产品部领导的看法，这样奖励机制完全由一个上级决定。</p></li><li><p>引入“利益补偿”或“转移支付”机制：<br>如果两个部门/地区必须分开独立核算，又不可避免会产生外部性，就用钱把账算平。对应故事里，D让A“补足亏损+分5%利润”；放到国家层面，就是中央对生态保护区、水库所在地的财政转移支付——谁为了大局吃亏，就由受益方或共同上级给谁发补贴。</p></li><li><p>调整边界，把“外部性内部化”（系统重组）：<br>如果A和B之间的摩擦不是偶尔一次，而是天天发生，每次都要领导D出来算账协调，管理成本就太高了。最彻底的办法就是合并主体——在公司里叫“部门重组”，把A和B合并成一个大事业部，一起背总利润；在国家治理里，就是《置身事内》常讲的调整行政区划（比如把跨省流域划归统一的水利委员会管辖），让外部冲突直接变成内部事务。</p></li><li><p>保证“权责利对等”（解决“有能力”的问题）：<br>扣回开头引用的那句话——不仅要“有意愿”，还要“有能力”。很多时候激励不相容，不是下级不想干，而是上面只派了任务、定好了考核，却没给对应的预算、审批权或人手。把对应的资源和决策权下放给执行者，激励机制才不会变成画大饼。</p></li></ol><p>这里面最重要的一条就是<strong>权责对等</strong>，在什么样的位置就应该有什么样的权利，有什么样的权利就应该承担什么样的责任，让一个管小地方的承担大责任不可靠也不实际。</p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
+    </content>
+    <id>https://blog.alphazero.top/2026/12/20/%E6%BF%80%E5%8A%B1%E7%9B%B8%E5%AE%B9/</id>
+    <link href="https://blog.alphazero.top/2026/12/20/%E6%BF%80%E5%8A%B1%E7%9B%B8%E5%AE%B9/"/>
+    <published>2026-12-20T14:07:27.000Z</published>
+    <summary>
+      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
+    </summary>
+    <title>激励相容</title>
+    <updated>2026-12-20T14:08:17.376Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Nonnika</name>
@@ -55,8 +95,8 @@
       <name>Nonnika</name>
     </author>
     <category term="阅读与资源" scheme="https://blog.alphazero.top/categories/%E9%98%85%E8%AF%BB%E4%B8%8E%E8%B5%84%E6%BA%90/"/>
-    <category term="比较有意思的话" scheme="https://blog.alphazero.top/tags/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D/"/>
     <category term="读书笔记" scheme="https://blog.alphazero.top/tags/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/"/>
+    <category term="比较有意思的话" scheme="https://blog.alphazero.top/tags/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D/"/>
     <category term="摘录" scheme="https://blog.alphazero.top/tags/%E6%91%98%E5%BD%95/"/>
     <content>
       <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><ul><li><p>一定不要忘记的是，你永远不可能别无选择，因为你至少可以选择什么都不做。 ——《博弈论》</p></li><li><p>我们的根本错觉是：总有一样东西会让我一直满足、永远快乐。 ——《纳瓦尔宝典》</p></li><li><p>我们从农业革命能学到的最重要一课，很可能就是物种演化上的成功并不代表个体的幸福。 ——《人类简史》</p></li><li><p>如果你能深入了解某个人，就不可能不对他产生好感。 ——《也许你该找个人聊聊》</p></li><li><p>影响大众想象力的不是事实本身，而是它所扩散和传播的方式。 ——《乌合之众》</p></li><li><p>人是爱自我解释的动物。擅长的时候，我们就说自己喜欢；不擅长的时候，我们就说自己没兴趣。 ——《认知觉醒（青少年版）》</p></li><li><p>你不知道的事比你知道的事更有意义。 ——《黑天鹅》</p></li><li><p>如果一个人在思考上接近完美，那么我很肯定他的情感绝不完美，因为你不能同时做好这两件事；思考和情感彼此互相阻碍着。 ——《分析心理学的理论与实践》</p></li><li><p>看似是人的问题，实则为情境问题。 ——《行为设计学：零成本改变》</p></li><li><p>创造性劳动是无法被强制榨取的，它必须在自由的状态下才能被激发。 ——《牛马游戏》</p></li><li><p>成功的关键并不在于做出正确判断，而在于避免做出错误判断。 ——《纳瓦尔宝典》</p></li><li><p>难的点不在于讲故事，而在于要让人相信。 ——《人类简史》</p></li><li><p>在群体中，蠢人、白痴和妒忌者不会再感到自己平庸和无能，而是产生了一种强烈、短暂却巨大的力量。 ——《乌合之众》</p></li><li><p>决定孩子行为的，不是孩子的经验，而是他从经验中得出的结论。 ——《自卑与超越》</p></li><li><p>多数人为了逃避真正的思考，愿意做任何事情。 ——《认知觉醒（青少年版）》</p></li><li><p>知识来源于经验，除此之外的都只能称之为信息。 ——《高敏感孩子的内心世界》</p></li><li><p>当机器完成所有工作时，谁应当获得回报？ ——《最后的经济》</p></li><li><p>改革需要理由，不改革却不需要任何理由。 ——《博弈论》</p></li><li><p>有时真正难相处的，是我们自己。 ——《也许你该找个人聊聊》</p></li><li><p>攻击性，不代表敌意，而代表一个人的生命力。 ——《弗洛伊德与为什么鸭》</p></li></ul><hr><p>上一期：<a href="/2025/10/14/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D%EF%BC%88%E4%B8%80%EF%BC%89/">比较有意思的话（一）</a></p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
@@ -269,8 +309,8 @@
       <name>Nonnika</name>
     </author>
     <category term="阅读与资源" scheme="https://blog.alphazero.top/categories/%E9%98%85%E8%AF%BB%E4%B8%8E%E8%B5%84%E6%BA%90/"/>
-    <category term="比较有意思的话" scheme="https://blog.alphazero.top/tags/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D/"/>
     <category term="读书笔记" scheme="https://blog.alphazero.top/tags/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/"/>
+    <category term="比较有意思的话" scheme="https://blog.alphazero.top/tags/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D/"/>
     <category term="摘录" scheme="https://blog.alphazero.top/tags/%E6%91%98%E5%BD%95/"/>
     <content>
       <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><ul><li><p>人自己会变，而且他人不可能完全真实客观地说出对你的看法，所有特点都具有两面性。</p></li><li><p>萨特说过：“他人即地狱。”但实际上“自身即地狱”。</p></li><li><p>每个故事都有许多条线索，人们总是避开那些与自己观点不吻合的线索。</p></li><li><p>人类之所以会有突出的社交技巧（以及同样人类独有的社会问题），有一大原因也正出自于此。独自一人的母亲，如果还得拖着孩子，就很难为自己和小孩取得足够的食物。所以，想养孩子，就需要其他家族成员和邻居持续提供协助。要养活一个小孩，得靠全部落共同的努力。</p></li><li><p>变化也常常伴随着失去。无所失则不得变，正因如此，人们常常说着要去改变，却依然驻足原地</p></li><li><p>人生三大问题 职业社会爱</p></li><li><p>兴百姓苦，亡百姓苦。</p></li><li><p>爱人先爱己</p></li><li><p>愉悦对方的同时也不要忘记愉悦自己，因为只有你同时也感到愉悦才能促使自己增加和对方的交流。如果一味讨好和奉承别人反而会受到别人的轻视，你自己也会感到无聊而疏远对方。</p></li><li><p>看一个人的智力是否上乘，只看其脑子里能否同时容纳两种相反的思想而无碍于其处世行事。这个定理强调的是思想可以相反或者有某种混乱之处，但行为方式却一定要一致。</p></li><li><p>某个专业的大学生毕业后能不能找到工作</p></li><li><p>我们自己必须要做能工巧匠，必须对那些主张加以剪裁取舍，将它们整合成自己的决定，这样才能做个有主见的人。</p></li><li><p>“晕轮效应”（halo effect），是指我们通常会先认识到一个人身上所具有的积极或消极方面的特征，然后就把这些特征和这个人的其他一切都联系起来。</p></li><li><p>要抵制信念固着的倾向，只要我们记住，强势批判思维需要我们认识到所有的判断都是临时性的，或者与情境相关</p></li><li><p>意义只能在交流中存在：只对某一个人有意义的话，实际上是没有意义的</p></li><li><p>如果一个人不能直面真实的性，甚至对性抱有负面和羞耻的看法，ta就无法面对真实的自己。这样的人将很容易被他人掌控，因为ta崇尚外部力量，却害怕自身的欲望。所以不能掌控自己的命运。性即主体。</p></li></ul><hr><p>下一期：<a href="/2026/12/16/%E6%AF%94%E8%BE%83%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E8%AF%9D%EF%BC%88%E4%BA%8C%EF%BC%89/">比较有意思的话（二）</a></p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
@@ -359,43 +399,5 @@
     </summary>
     <title>SDL入门</title>
     <updated>2026-11-27T10:23:59.345Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Nonnika</name>
-    </author>
-    <category term="阅读与资源" scheme="https://blog.alphazero.top/categories/%E9%98%85%E8%AF%BB%E4%B8%8E%E8%B5%84%E6%BA%90/"/>
-    <category term="资源整理" scheme="https://blog.alphazero.top/tags/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86/"/>
-    <category term="工具" scheme="https://blog.alphazero.top/tags/%E5%B7%A5%E5%85%B7/"/>
-    <content>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><h2 id="编程相关">编程相关</h2><p>🤷‍♂️ OI Wiki：<a href="https://oi-wiki.org/">OI Wiki - OI Wiki</a><br><strong>介绍</strong>：一个ACM算法比赛爱好者的集合网站</p><p>🚀 菜鸟教程：<a href="https://www.runoob.com/">菜鸟教程 - 学的不仅是技术，更是梦想！</a><br><strong>介绍</strong>：一个编程学习网站</p><h2 id="万恶PPT">万恶PPT</h2><p>🫡 第一PPT：<a href="https://www.1ppt.com/">PPT模板_PPT模版免费下载_免费PPT模板下载 -【第一PPT】</a><br><strong>介绍</strong>：这个网站或许不够出彩但一定好用</p><p>👍 优品PPT：<a href="https://www.ypppt.com/sucai/renwu/">PPT人物素材_PPT人物插图_PPT人物图片 - 优品PPT</a><br><strong>介绍</strong>：经过我检验的PPT素材获取平台</p><p>🐉 字体天下：<a href="https://www.fonts.net.cn/">字体天下-提供各类字体的免费下载和在线预览服务</a><br><strong>介绍</strong>：免费字体下载，装饰你的PPT</p><h2 id="AI工具">AI工具</h2><blockquote><p>这是我最喜欢的部分，哈哈。</p></blockquote><p>🚀 KIMI：<a href="https://kimi.moonshot.cn/">Kimi - 会推理解析，能深度思考的AI助手</a><br><strong>介绍</strong>：推荐的原因很简单，谁让他可以一键生成PPT呢</p><p>💻 Trae：<a href="https://www.trae.com.cn/download">Trae - AI 原生 IDE</a><br><strong>介绍</strong>：基于AI构建的IDE，不过基础不牢可不要依赖</p><p>🚀 百度文心一言：<a href="https://yiyan.baidu.com/">文心一言</a><br><strong>介绍</strong>：说到百度大家可能好感骤减，但不得不说自从文心一言完全免费之后百度是真香啊，毕竟国内唯一一个有代码执行器的AI</p><h2 id="社区类">社区类</h2><p>💻 Linux Do：<a href="https://linux.do/">LINUX DO - 新的理想型社区</a><br><strong>介绍</strong>：伟大理想主义者的联盟，在这里只有温和的技术交流没有抖音中的阴阳怪气</p><h2 id="工具类">工具类</h2><p>🎵 音乐搜索：<a href="http://www.xmsj.org/">音乐搜索器 - 多站合一音乐搜索,音乐在线试听</a><br><strong>介绍</strong>：作为一名资深本地音乐玩家，没有什么比找音乐资源更困难了</p><p>🌍 FreeMind：<a href="https://apps.microsoft.com/detail/9NJ0R2C43F8D?hl=neutral&amp;gl=CN&amp;ocid=pdpshare">FreeMind-Make your mind free</a><br><strong>介绍</strong>：开源免费的思维导图软件就是有点丑</p><p>🔍 Obsidian：<a href="https://obsidian.md/">Obsidian - Sharpen your thinking</a><br><strong>介绍</strong>：强大的双链接MarkDown笔记软件，唯一缺点就是云同步不过我就一台电脑要什么自行车</p><p>➕ GeoGebra：<a href="https://www.geogebra.org/?lang=zh-CN">GeoGebra - the world’s favorite, free math tools used by over 100 million students and teachers</a><br><strong>介绍</strong>：免费强大、风靡全球的数学工具</p><hr><p>下一期：<a href="/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86%EF%BC%88%E4%BA%8C%EF%BC%89/">资源整理（二）</a></p></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
-    </content>
-    <id>https://blog.alphazero.top/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86%EF%BC%88%E4%B8%80%EF%BC%89/</id>
-    <link href="https://blog.alphazero.top/2025/08/10/%E8%B5%84%E6%BA%90%E6%95%B4%E7%90%86%EF%BC%88%E4%B8%80%EF%BC%89/"/>
-    <published>2025-08-10T15:05:17.000Z</published>
-    <summary>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
-    </summary>
-    <title>资源整理（一）</title>
-    <updated>2026-12-16T14:07:46.072Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Nonnika</name>
-    </author>
-    <category term="算法与基础" scheme="https://blog.alphazero.top/categories/%E7%AE%97%E6%B3%95%E4%B8%8E%E5%9F%BA%E7%A1%80/"/>
-    <category term="计算机基础" scheme="https://blog.alphazero.top/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E7%A1%80/"/>
-    <category term="二进制" scheme="https://blog.alphazero.top/tags/%E4%BA%8C%E8%BF%9B%E5%88%B6/"/>
-    <content>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div class=".article-gallery"><p><strong>AIGC声明</strong>：部分使用AIGC</p><ul><li><p>对于正数，补码与原码相同的。</p></li><li><p>负数在计算机中是使用其补码来表示的</p></li><li><p>对于负数，补码是将原码的符号位保持不变，数值位按位取反后加1</p></li></ul><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><code class="hljs text">原码：10000001<br>补码：Step1：11111110<br>      Step2：11111111<br></code></pre></td></tr></table></figure><p>在计算机中，<strong>反码（One's Complement）</strong> 是一种数值的二进制表示方法，常用于辅助补码的计算。它的规则相对简单，但存在一些局限性。以下是关于反码的详细说明：</p><h2 id="一、反码的定义与计算规则">一、反码的定义与计算规则</h2><h3 id="1-正数的反码">1. 正数的反码</h3><p>与原码相同，即 <strong>符号位为 0，数值位不变</strong>。<br><strong>示例</strong>：</p><ul><li>十进制数 <code>+5</code>（4 位）的原码和反码均为：<code>0101</code>。</li></ul><h3 id="2-负数的反码">2. 负数的反码</h3><p><strong>符号位为 1，数值位按位取反（0 变 1，1 变 0）</strong>。<br><strong>示例</strong>：</p><ul><li>十进制数 <code>-5</code>（4 位）的原码为 <code>1101</code>，反码为 <code>1010</code>（符号位不变，数值位 <code>101</code> → <code>010</code>）。</li></ul><h2 id="二、反码的特点">二、反码的特点</h2><ol><li><p><strong>存在 “负零” 问题</strong></p><ul><li>十进制 <code>0</code> 的反码有两种表示：<ul><li><code>+0</code> 的反码：<code>0000</code>（4 位）。</li><li><code>-0</code> 的反码：<code>1111</code>（4 位）。</li></ul></li><li>这会导致逻辑判断混乱（例如 <code>0000</code> 和 <code>1111</code> 都表示 0），因此反码在实际计算机中很少直接使用，而是作为补码的中间步骤。</li></ul></li><li><p><strong>取值范围</strong></p><ul><li><strong>n 位反码</strong>的取值范围为：<br><strong><span class="katex"><span class="katex-mathml"><math><semantics><mrow><mo>−</mo><mo>(</mo><msup><mn>2</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>)</mo></mrow><annotation encoding="application/x-tex">-(2^{n-1}-1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.8141079999999999em;"></span><span class="strut bottom" style="height:1.064108em;vertical-align:-0.25em;"></span><span class="base textstyle uncramped"><span class="mord">−</span><span class="mopen">(</span><span class="mord"><span class="mord mathrm">2</span><span class="vlist"><span style="top:-0.363em;margin-right:0.05em;"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span><span class="reset-textstyle scriptstyle uncramped"><span class="mord scriptstyle uncramped"><span class="mord mathit">n</span><span class="mbin">−</span><span class="mord mathrm">1</span></span></span></span><span class="baseline-fix"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span>​</span></span></span><span class="mbin">−</span><span class="mord mathrm">1</span><span class="mclose">)</span></span></span></span> ~ <span class="katex"><span class="katex-mathml"><math><semantics><mrow><mo>+</mo><mo>(</mo><msup><mn>2</mn><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>−</mo><mn>1</mn><mo>)</mo></mrow><annotation encoding="application/x-tex">+(2^{n-1}-1)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="strut" style="height:0.8141079999999999em;"></span><span class="strut bottom" style="height:1.064108em;vertical-align:-0.25em;"></span><span class="base textstyle uncramped"><span class="mord">+</span><span class="mopen">(</span><span class="mord"><span class="mord mathrm">2</span><span class="vlist"><span style="top:-0.363em;margin-right:0.05em;"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span><span class="reset-textstyle scriptstyle uncramped"><span class="mord scriptstyle uncramped"><span class="mord mathit">n</span><span class="mbin">−</span><span class="mord mathrm">1</span></span></span></span><span class="baseline-fix"><span class="fontsize-ensurer reset-size5 size5"><span style="font-size:0em;">​</span></span>​</span></span></span><span class="mbin">−</span><span class="mord mathrm">1</span><span class="mclose">)</span></span></span></span></strong>。</li><li><strong>示例（4 位）</strong>：<ul><li>最小值：<code>1111</code>（反码）→ 对应十进制 <code>-7</code>。</li><li>最大值：<code>0111</code>（反码）→ 对应十进制 <code>+7</code>。</li></ul></li></ul></li></ol></div><script src="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/js/lightgallery.min.js"></script><script>if (typeof lightGallery !== 'undefined') {        var options = {            selector: '.gallery-item'        };        lightGallery(document.getElementsByClassName('.article-gallery')[0], options);        }</script>]]>
-    </content>
-    <id>https://blog.alphazero.top/2025/08/10/%E8%A1%A5%E7%A0%81/</id>
-    <link href="https://blog.alphazero.top/2025/08/10/%E8%A1%A5%E7%A0%81/"/>
-    <published>2025-08-10T02:30:42.000Z</published>
-    <summary>
-      <![CDATA[<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/lightgallery.js/1.0.1/css/lightgallery.min.css" /><div]]>
-    </summary>
-    <title>补码</title>
-    <updated>2026-11-27T10:24:43.377Z</updated>
   </entry>
 </feed>
